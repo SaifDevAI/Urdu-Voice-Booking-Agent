@@ -1,0 +1,1201 @@
+utterance,intent,service,language,hour_of_day,utterance_length_chars
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 46),price,haircut,ur,15,81
+Morning mein kitne baje open hotay hain for consultation? (180),hours,consultation,mixed_ur_en,16,63
+Morning mein kitne baje open hotay hain for dental checkup? (87),hours,dental_checkup,mixed_ur_en,20,64
+براہ کرم حمزہ کے لیے ہفتہ کو 15:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,17,63
+براہ کرم بلال کے لیے ہفتہ کو 10:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,10,69
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (198),price,cleaning,mixed_ur_en,10,76
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (36),faq,haircut,mixed_ur_en,12,73
+Bata dein Friday ko consultation karwane ke kitne paise lagain ge? (170),price,consultation,roman_ur,11,72
+Hira ki facial booking Saturday 19:30 ko reschedule karni hai.,reschedule,facial,roman_ur,19,62
+Kya aaj 13:00 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,13,62
+Kya Saturday 19:30 baje haircut mil sakta hai? Book karna hai. (161),book,haircut,roman_ur,20,68
+Ayesha ki dental checkup appointment aaj 13:00 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,19,68
+Nadia ki cleaning booking Monday 16:30 ko reschedule karni hai.,reschedule,cleaning,roman_ur,18,63
+کیا اتوار یا پرسوں کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,10,58
+Can I book cleaning appointment kal 18:00 baje? (108),book,cleaning,mixed_ur_en,12,53
+Iqra ki consultation appointment kal 18:00 wali cancel kar dein.,cancel,consultation,mixed_ur_en,9,64
+Usman ki dental checkup booking kal 18:00 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,19,66
+Kya Friday 15:00 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,10,67
+Salon ki timings kya hain aur lunch break kab hota hai? (98),hours,cleaning,roman_ur,19,60
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (99),price,facial,mixed_ur_en,16,73
+Kya kal 18:00 baje cleaning mil sakta hai? Book karna hai. (143),book,cleaning,roman_ur,9,64
+Bata dein Monday ko cleaning karwane ke kitne paise lagain ge? (188),price,cleaning,roman_ur,16,68
+Can I book cleaning appointment aaj 13:00 baje? (138),book,cleaning,mixed_ur_en,12,53
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (189),price,facial,mixed_ur_en,10,74
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 19:30 بجے کر دیں۔,reschedule,dental_checkup,ur,9,78
+Mujhe apni Tuesday 10:00 wali consultation booking khatam karwani hai. (200),cancel,consultation,roman_ur,14,76
+Mujhe apni kal 18:00 wali facial booking khatam karwani hai. (164),cancel,facial,roman_ur,18,66
+Hira ki facial booking parso 11:30 ko reschedule karni hai.,reschedule,facial,roman_ur,12,59
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔ (نمبر 88),cancel,cleaning,ur,14,75
+Kya parso 11:30 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,14,64
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 163),price,cleaning,ur,11,76
+Mujhe apni Saturday 19:30 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,15,73
+Salon ki timings kya hain aur lunch break kab hota hai? (191),hours,haircut,roman_ur,17,61
+Hamza ki facial appointment ka time change karke kal 18:00 kar dein. (129),reschedule,facial,mixed_ur_en,13,74
+Bata dein Saturday ko dental checkup karwane ke kitne paise lagain ge? (182),price,dental_checkup,roman_ur,9,76
+براہ کرم سعد کے لیے پرسوں کو 16:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,17,64
+Salon ki timings kya hain aur lunch break kab hota hai? (56),hours,haircut,roman_ur,10,60
+براہ کرم عثمان کے لیے پرسوں کو 15:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,11,77
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔,cancel,dental_checkup,ur,16,79
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (165),price,consultation,mixed_ur_en,9,80
+Morning mein kitne baje open hotay hain for dental checkup? (177),hours,dental_checkup,mixed_ur_en,10,65
+Can I book cleaning appointment Monday 16:30 baje? (153),book,cleaning,mixed_ur_en,15,56
+Usman ki dental checkup booking Monday 16:30 ko reschedule karni hai. (167),reschedule,dental_checkup,roman_ur,19,75
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 100),cancel,consultation,ur,12,76
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (90),faq,consultation,mixed_ur_en,12,78
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain?,price,dental_checkup,mixed_ur_en,9,76
+Kya Saturday 19:30 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,17,62
+haircut mein kitna time lagta hai aur kya parking available hai? (101),faq,haircut,roman_ur,11,70
+facial mein kitna time lagta hai aur kya parking available hai? (89),faq,facial,roman_ur,13,68
+Morning mein kitne baje open hotay hain for cleaning? (198),hours,cleaning,mixed_ur_en,11,59
+Saad ki cleaning appointment Monday 16:30 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,19,63
+Kya aaj 13:00 baje consultation mil sakta hai? Book karna hai. (110),book,consultation,roman_ur,14,68
+consultation mein kitna time lagta hai aur kya parking available hai? (50),faq,consultation,roman_ur,11,74
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 121),price,haircut,ur,17,82
+Kya parso 11:30 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,19,66
+Salon ki timings kya hain aur lunch break kab hota hai? (122),hours,dental_checkup,roman_ur,14,61
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (30),price,consultation,mixed_ur_en,10,79
+Kya Monday 16:30 baje consultation mil sakta hai? Book karna hai. (125),book,consultation,roman_ur,13,71
+Can I book facial appointment kal 18:00 baje?,book,facial,mixed_ur_en,9,45
+براہ کرم حمزہ کے لیے پرسوں کو 19:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,14,64
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 40),cancel,consultation,ur,18,75
+Mujhe apni parso 11:30 wali facial booking khatam karwani hai. (134),cancel,facial,roman_ur,13,68
+Mujhe apni kal 18:00 wali consultation booking khatam karwani hai. (185),cancel,consultation,roman_ur,13,72
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 18:00 بجے کر دیں۔,reschedule,haircut,ur,14,73
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (96),price,haircut,mixed_ur_en,12,74
+Usman ki dental checkup booking kal 18:00 ko reschedule karni hai. (122),reschedule,dental_checkup,roman_ur,17,72
+کیا اتوار یا پرسوں کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,17,58
+Saad ki cleaning appointment ka time change karke Friday 15:00 kar dein.,reschedule,cleaning,mixed_ur_en,14,72
+Ayesha ki dental checkup appointment ka time change karke Saturday 19:30 kar dein. (147),reschedule,dental_checkup,mixed_ur_en,13,88
+کیا اتوار یا ہفتہ کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,9,56
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 151),cancel,haircut,ur,17,83
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (48),faq,cleaning,mixed_ur_en,15,74
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (174),faq,facial,mixed_ur_en,16,73
+Can I book haircut appointment Saturday 19:30 baje?,book,haircut,mixed_ur_en,12,51
+facial mein kitna time lagta hai aur kya parking available hai? (194),faq,facial,roman_ur,19,69
+Salon ki timings kya hain aur lunch break kab hota hai? (8),hours,cleaning,roman_ur,15,59
+Omar ki haircut booking Friday 15:00 ko reschedule karni hai. (191),reschedule,haircut,roman_ur,15,67
+facial mein kitna time lagta hai aur kya parking available hai? (149),faq,facial,roman_ur,9,69
+cleaning mein kitna time lagta hai aur kya parking available hai? (128),faq,cleaning,roman_ur,20,71
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔ (نمبر 85),cancel,consultation,ur,9,76
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 82),price,dental_checkup,ur,16,88
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 97),price,dental_checkup,ur,20,88
+کیا اتوار یا ہفتہ کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,16,56
+Kya kal 18:00 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,20,58
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (93),faq,cleaning,mixed_ur_en,14,74
+Salon ki timings kya hain aur lunch break kab hota hai? (14),hours,facial,roman_ur,13,60
+Bata dein Tuesday ko dental checkup karwane ke kitne paise lagain ge? (137),price,dental_checkup,roman_ur,14,75
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 16:30 بجے کر دیں۔,reschedule,consultation,ur,14,67
+Bata dein Friday ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,11,68
+Bata dein parso ko facial karwane ke kitne paise lagain ge? (134),price,facial,roman_ur,10,65
+Bata dein aaj ko facial karwane ke kitne paise lagain ge? (194),price,facial,roman_ur,11,63
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 31),price,haircut,ur,18,81
+Ayesha ki dental checkup appointment ka time change karke parso 11:30 kar dein.,reschedule,dental_checkup,mixed_ur_en,9,79
+Sana ki haircut appointment ka time change karke Monday 16:30 kar dein. (111),reschedule,haircut,mixed_ur_en,12,77
+Salon ki timings kya hain aur lunch break kab hota hai? (197),hours,dental_checkup,roman_ur,20,61
+کیا اتوار یا پرسوں کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,9,58
+Sana ki haircut appointment Friday 15:00 wali cancel kar dein.,cancel,haircut,mixed_ur_en,10,62
+Salon ki timings kya hain aur lunch break kab hota hai? (80),hours,consultation,roman_ur,17,60
+Ayesha ki dental checkup appointment ka time change karke Monday 16:30 kar dein.,reschedule,dental_checkup,mixed_ur_en,13,80
+براہ کرم حمزہ کے لیے ہفتہ کو 10:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,20,63
+کیا اتوار یا ہفتہ کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,17,57
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (117),price,dental_checkup,mixed_ur_en,18,82
+Saad ki cleaning appointment ka time change karke kal 18:00 kar dein. (108),reschedule,cleaning,mixed_ur_en,14,75
+Bata dein aaj ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,20,63
+براہ کرم حمزہ کے لیے پرسوں کو 11:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,13,64
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 16:30 بجے کر دیں۔,reschedule,haircut,ur,12,73
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 73),price,cleaning,ur,18,75
+کیا اتوار یا ہفتہ کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,10,57
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 100),price,consultation,ur,17,76
+Saad ki cleaning appointment Monday 16:30 wali cancel kar dein. (153),cancel,cleaning,mixed_ur_en,11,69
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 22),price,dental_checkup,ur,20,88
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 172),faq,dental_checkup,ur,13,93
+Iqra ki consultation appointment Friday 15:00 wali cancel kar dein. (135),cancel,consultation,mixed_ur_en,12,73
+Kya Friday 15:00 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,18,65
+Can I book dental checkup appointment aaj 13:00 baje?,book,dental_checkup,mixed_ur_en,20,53
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 178),price,cleaning,ur,16,76
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (168),price,cleaning,mixed_ur_en,13,76
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 61),cancel,haircut,ur,17,82
+کیا اتوار یا پرسوں کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,11,58
+consultation mein kitna time lagta hai aur kya parking available hai? (125),faq,consultation,roman_ur,15,75
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 34),faq,facial,ur,19,80
+Hamza ki facial appointment ka time change karke Monday 16:30 kar dein. (174),reschedule,facial,mixed_ur_en,15,77
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 15:00 بجے کر دیں۔,reschedule,haircut,ur,13,72
+Kya aaj 13:00 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,12,57
+Salon ki timings kya hain aur lunch break kab hota hai? (152),hours,dental_checkup,roman_ur,9,61
+Mujhe apni Monday 16:30 wali haircut booking khatam karwani hai. (146),cancel,haircut,roman_ur,16,70
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 46),faq,haircut,ur,9,86
+براہ کرم سعد کے لیے پرسوں کو 18:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,10,64
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (66),faq,haircut,mixed_ur_en,16,73
+Salon ki timings kya hain aur lunch break kab hota hai? (173),hours,cleaning,roman_ur,10,61
+Ayesha ki dental checkup appointment ka time change karke Saturday 19:30 kar dein.,reschedule,dental_checkup,mixed_ur_en,15,82
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 11:30 بجے کر دیں۔,reschedule,dental_checkup,ur,10,78
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 16:30 بجے کر دیں۔,reschedule,dental_checkup,ur,12,79
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ),faq,haircut,ur,19,76
+Saad ki cleaning appointment Tuesday 10:00 wali cancel kar dein. (123),cancel,cleaning,mixed_ur_en,16,70
+Hamza ki facial appointment Tuesday 10:00 wali cancel kar dein. (144),cancel,facial,mixed_ur_en,9,69
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (147),faq,dental_checkup,mixed_ur_en,18,81
+Saad ki cleaning appointment ka time change karke aaj 13:00 kar dein.,reschedule,cleaning,mixed_ur_en,19,69
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 15:00 بجے کر دیں۔,reschedule,cleaning,ur,10,67
+Iqra ki consultation appointment ka time change karke kal 18:00 kar dein. (150),reschedule,consultation,mixed_ur_en,15,79
+کیا اتوار یا پرسوں کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,9,58
+haircut mein kitna time lagta hai aur kya parking available hai? (116),faq,haircut,roman_ur,20,70
+Hamza ki facial appointment Friday 15:00 wali cancel kar dein.,cancel,facial,mixed_ur_en,17,62
+Mujhe apni Friday 15:00 wali dental checkup booking khatam karwani hai. (107),cancel,dental_checkup,roman_ur,17,77
+براہ کرم علی کے لیے ہفتہ کو 11:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,17,63
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔,cancel,haircut,ur,13,71
+Saad ki cleaning appointment parso 11:30 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,16,62
+Mujhe apni parso 11:30 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,12,70
+Morning mein kitne baje open hotay hain for consultation? (150),hours,consultation,mixed_ur_en,19,63
+Mujhe apni Saturday 19:30 wali consultation booking khatam karwani hai. (140),cancel,consultation,roman_ur,9,77
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 49),cancel,facial,ur,9,76
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 100),faq,consultation,ur,20,82
+Mujhe apni Monday 16:30 wali cleaning booking khatam karwani hai. (188),cancel,cleaning,roman_ur,10,71
+Can I book consultation appointment Saturday 19:30 baje?,book,consultation,mixed_ur_en,19,56
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (180),faq,consultation,mixed_ur_en,12,79
+Ayesha ki dental checkup appointment ka time change karke Friday 15:00 kar dein. (177),reschedule,dental_checkup,mixed_ur_en,20,86
+Saad ki cleaning appointment parso 11:30 wali cancel kar dein. (183),cancel,cleaning,mixed_ur_en,19,68
+haircut mein kitna time lagta hai aur kya parking available hai? (26),faq,haircut,roman_ur,9,69
+Hira ki facial booking Saturday 19:30 ko reschedule karni hai. (119),reschedule,facial,roman_ur,13,68
+Kya Monday 16:30 baje cleaning mil sakta hai? Book karna hai. (188),book,cleaning,roman_ur,14,67
+Kya aaj 13:00 baje facial mil sakta hai? Book karna hai. (194),book,facial,roman_ur,14,62
+Salon ki timings kya hain aur lunch break kab hota hai? (134),hours,facial,roman_ur,13,61
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (183),price,cleaning,mixed_ur_en,13,76
+Hamza ki facial appointment Monday 16:30 wali cancel kar dein. (174),cancel,facial,mixed_ur_en,13,68
+Ayesha ki dental checkup appointment ka time change karke kal 18:00 kar dein.,reschedule,dental_checkup,mixed_ur_en,11,77
+Saad ki cleaning appointment ka time change karke aaj 13:00 kar dein. (138),reschedule,cleaning,mixed_ur_en,20,75
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 13:00 بجے کر دیں۔,reschedule,dental_checkup,ur,15,78
+براہ کرم عثمان کے لیے ہفتہ کو 15:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,10,76
+Saad ki cleaning appointment kal 18:00 wali cancel kar dein. (108),cancel,cleaning,mixed_ur_en,9,66
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (36),price,haircut,mixed_ur_en,19,74
+براہ کرم عثمان کے لیے پرسوں کو 11:30 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,12,77
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (66),price,haircut,mixed_ur_en,14,74
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 67),cancel,dental_checkup,ur,12,89
+Morning mein kitne baje open hotay hain for consultation? (135),hours,consultation,mixed_ur_en,14,63
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 52),cancel,dental_checkup,ur,9,88
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 18:00 بجے کر دیں۔,reschedule,facial,ur,18,67
+Iqra ki consultation appointment ka time change karke Friday 15:00 kar dein. (135),reschedule,consultation,mixed_ur_en,18,82
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔ (نمبر 175),cancel,consultation,ur,12,77
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 166),faq,haircut,ur,16,87
+کیا اتوار یا ہفتہ کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,18,58
+Mujhe apni aaj 13:00 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,16,62
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی),price,consultation,ur,10,65
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 76),cancel,haircut,ur,15,81
+Usman ki dental checkup booking Friday 15:00 ko reschedule karni hai. (107),reschedule,dental_checkup,roman_ur,16,75
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (72),price,dental_checkup,mixed_ur_en,16,81
+Morning mein kitne baje open hotay hain for facial?,hours,facial,mixed_ur_en,16,51
+Hamza ki facial appointment ka time change karke Tuesday 10:00 kar dein.,reschedule,facial,mixed_ur_en,9,72
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 106),price,haircut,ur,16,82
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 37),price,dental_checkup,ur,14,88
+Kya aaj 13:00 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,19,56
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain?,faq,facial,mixed_ur_en,20,67
+Bata dein parso ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,12,60
+براہ کرم علی کے لیے پرسوں کو 19:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,20,64
+Hamza ki facial appointment Friday 15:00 wali cancel kar dein. (114),cancel,facial,mixed_ur_en,16,68
+Saad ki cleaning appointment aaj 13:00 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,16,60
+Mujhe apni kal 18:00 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,10,61
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (84),price,facial,mixed_ur_en,14,73
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (81),price,haircut,mixed_ur_en,11,74
+Mujhe apni Monday 16:30 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,10,63
+cleaning mein kitna time lagta hai aur kya parking available hai? (98),faq,cleaning,roman_ur,12,70
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (141),faq,haircut,mixed_ur_en,19,74
+کیا اتوار یا پرسوں کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,19,57
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (93),price,cleaning,mixed_ur_en,17,75
+Morning mein kitne baje open hotay hain for facial? (24),hours,facial,mixed_ur_en,13,56
+Mujhe apni parso 11:30 wali haircut booking khatam karwani hai. (176),cancel,haircut,roman_ur,19,69
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 73),cancel,cleaning,ur,19,76
+براہ کرم علی کے لیے پرسوں کو 16:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,16,64
+Fatima ki consultation booking Monday 16:30 ko reschedule karni hai.,reschedule,consultation,roman_ur,13,68
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 118),faq,cleaning,ur,18,82
+براہ کرم عثمان کے لیے پرسوں کو 10:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,20,77
+Salon ki timings kya hain aur lunch break kab hota hai? (62),hours,dental_checkup,roman_ur,11,60
+Saad ki cleaning appointment ka time change karke Monday 16:30 kar dein. (153),reschedule,cleaning,mixed_ur_en,17,78
+براہ کرم بلال کے لیے پرسوں کو 18:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,15,70
+کیا اتوار یا ہفتہ کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,16,58
+Saad ki cleaning appointment ka time change karke parso 11:30 kar dein.,reschedule,cleaning,mixed_ur_en,19,71
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (99),faq,facial,mixed_ur_en,15,72
+Kya Friday 15:00 baje cleaning mil sakta hai? Book karna hai. (128),book,cleaning,roman_ur,20,67
+Can I book cleaning appointment Monday 16:30 baje?,book,cleaning,mixed_ur_en,10,50
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 184),price,facial,ur,16,76
+کیا اتوار یا پرسوں کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,20,57
+haircut mein kitna time lagta hai aur kya parking available hai? (86),faq,haircut,roman_ur,16,69
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (57),faq,dental_checkup,mixed_ur_en,10,80
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 16:30 بجے کر دیں۔,reschedule,cleaning,ur,9,68
+Kya Monday 16:30 baje dental checkup mil sakta hai? Book karna hai. (167),book,dental_checkup,roman_ur,14,73
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (57),price,dental_checkup,mixed_ur_en,13,81
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 43),price,cleaning,ur,15,75
+Salon ki timings kya hain aur lunch break kab hota hai? (11),hours,haircut,roman_ur,13,60
+براہ کرم بلال کے لیے ہفتہ کو 18:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,15,69
+Can I book haircut appointment parso 11:30 baje?,book,haircut,mixed_ur_en,9,48
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (48),price,cleaning,mixed_ur_en,19,75
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 18:00 بجے کر دیں۔,reschedule,consultation,ur,18,67
+Hamza ki facial appointment ka time change karke Monday 16:30 kar dein.,reschedule,facial,mixed_ur_en,11,71
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 13:00 بجے کر دیں۔,reschedule,haircut,ur,14,72
+کیا اتوار یا پرسوں کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,15,57
+Morning mein kitne baje open hotay hain for facial? (129),hours,facial,mixed_ur_en,17,57
+Kya Tuesday 10:00 baje haircut mil sakta hai? Book karna hai. (116),book,haircut,roman_ur,20,67
+Mujhe apni Tuesday 10:00 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,14,66
+براہ کرم علی کے لیے ہفتہ کو 13:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,14,63
+Bata dein Tuesday ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,18,61
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (45),faq,consultation,mixed_ur_en,20,78
+Iqra ki consultation appointment ka time change karke kal 18:00 kar dein.,reschedule,consultation,mixed_ur_en,9,73
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (111),price,haircut,mixed_ur_en,12,75
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 76),faq,haircut,ur,16,86
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 64),faq,facial,ur,18,80
+براہ کرم بلال کے لیے ہفتہ کو 13:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,19,69
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 18:00 بجے کر دیں۔,reschedule,consultation,ur,15,68
+براہ کرم بلال کے لیے پرسوں کو 13:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,13,70
+Can I book cleaning appointment Tuesday 10:00 baje?,book,cleaning,mixed_ur_en,9,51
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 181),price,haircut,ur,11,82
+Usman ki dental checkup booking aaj 13:00 ko reschedule karni hai. (152),reschedule,dental_checkup,roman_ur,17,72
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 118),price,cleaning,ur,14,76
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔,cancel,haircut,ur,9,72
+Hira ki facial booking Friday 15:00 ko reschedule karni hai. (149),reschedule,facial,roman_ur,20,66
+Can I book haircut appointment Friday 15:00 baje? (156),book,haircut,mixed_ur_en,17,55
+Bata dein kal ko facial karwane ke kitne paise lagain ge? (164),price,facial,roman_ur,13,63
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 112),price,dental_checkup,ur,15,89
+Bata dein parso ko cleaning karwane ke kitne paise lagain ge? (113),price,cleaning,roman_ur,20,67
+براہ کرم عثمان کے لیے ہفتہ کو 13:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,14,76
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 13:00 بجے کر دیں۔,reschedule,facial,ur,19,66
+Mujhe apni parso 11:30 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,10,64
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (87),price,dental_checkup,mixed_ur_en,13,81
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان),price,dental_checkup,ur,10,78
+Ayesha ki dental checkup appointment ka time change karke Monday 16:30 kar dein. (132),reschedule,dental_checkup,mixed_ur_en,13,86
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (180),price,consultation,mixed_ur_en,14,80
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 127),cancel,dental_checkup,ur,20,90
+Ayesha ki dental checkup appointment kal 18:00 wali cancel kar dein. (192),cancel,dental_checkup,mixed_ur_en,18,74
+Bata dein Monday ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,19,60
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 157),price,dental_checkup,ur,14,89
+Salon ki timings kya hain aur lunch break kab hota hai? (146),hours,haircut,roman_ur,17,61
+Kya Friday 15:00 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,13,60
+Morning mein kitne baje open hotay hain for consultation? (90),hours,consultation,mixed_ur_en,13,62
+Mujhe apni parso 11:30 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,19,62
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (18),faq,cleaning,mixed_ur_en,14,74
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں),faq,consultation,ur,11,72
+Can I book cleaning appointment Saturday 19:30 baje? (168),book,cleaning,mixed_ur_en,10,58
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 55),price,consultation,ur,17,75
+Morning mein kitne baje open hotay hain for haircut? (51),hours,haircut,mixed_ur_en,19,57
+Salon ki timings kya hain aur lunch break kab hota hai? (149),hours,facial,roman_ur,16,61
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 11:30 بجے کر دیں۔,reschedule,haircut,ur,10,73
+Morning mein kitne baje open hotay hain for haircut? (186),hours,haircut,mixed_ur_en,15,58
+consultation mein kitna time lagta hai aur kya parking available hai? (110),faq,consultation,roman_ur,15,75
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (78),price,cleaning,mixed_ur_en,9,75
+Morning mein kitne baje open hotay hain for consultation? (120),hours,consultation,mixed_ur_en,10,63
+Hira ki facial booking Friday 15:00 ko reschedule karni hai.,reschedule,facial,roman_ur,9,60
+Kya Tuesday 10:00 baje dental checkup mil sakta hai? Book karna hai. (137),book,dental_checkup,roman_ur,14,74
+Sana ki haircut appointment kal 18:00 wali cancel kar dein.,cancel,haircut,mixed_ur_en,16,59
+کیا اتوار یا پرسوں کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,13,59
+کیا اتوار یا ہفتہ کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,16,57
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔ (نمبر 55),cancel,consultation,ur,17,76
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (27),faq,dental_checkup,mixed_ur_en,9,80
+Mujhe apni Monday 16:30 wali consultation booking khatam karwani hai. (125),cancel,consultation,roman_ur,15,75
+Nadia ki cleaning booking Friday 15:00 ko reschedule karni hai.,reschedule,cleaning,roman_ur,20,63
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 15:00 بجے کر دیں۔,reschedule,facial,ur,15,66
+Salon ki timings kya hain aur lunch break kab hota hai? (161),hours,haircut,roman_ur,10,61
+Hira ki facial booking kal 18:00 ko reschedule karni hai.,reschedule,facial,roman_ur,10,57
+Usman ki dental checkup booking Saturday 19:30 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,12,71
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 10:00 بجے کر دیں۔,reschedule,haircut,ur,14,72
+Salon ki timings kya hain aur lunch break kab hota hai? (164),hours,facial,roman_ur,18,61
+Kya Friday 15:00 baje consultation mil sakta hai? Book karna hai. (170),book,consultation,roman_ur,15,71
+Salon ki timings kya hain aur lunch break kab hota hai? (179),hours,facial,roman_ur,11,61
+کیا اتوار یا ہفتہ کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,16,58
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (27),price,dental_checkup,mixed_ur_en,13,81
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (24),price,facial,mixed_ur_en,12,73
+Nadia ki cleaning booking Friday 15:00 ko reschedule karni hai. (128),reschedule,cleaning,roman_ur,10,69
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 139),cancel,facial,ur,17,77
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 43),cancel,cleaning,ur,18,76
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 109),faq,facial,ur,16,82
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔,cancel,facial,ur,10,65
+Omar ki haircut booking aaj 13:00 ko reschedule karni hai. (131),reschedule,haircut,roman_ur,18,64
+Hamza ki facial appointment ka time change karke Saturday 19:30 kar dein.,reschedule,facial,mixed_ur_en,20,73
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 124),faq,facial,ur,15,81
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (54),faq,facial,mixed_ur_en,9,72
+Fatima ki consultation booking kal 18:00 ko reschedule karni hai.,reschedule,consultation,roman_ur,14,65
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 181),cancel,haircut,ur,15,83
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 175),faq,consultation,ur,9,83
+براہ کرم بلال کے لیے پرسوں کو 10:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,10,70
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 10:00 بجے کر دیں۔,reschedule,consultation,ur,11,67
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (132),faq,dental_checkup,mixed_ur_en,16,81
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (63),faq,cleaning,mixed_ur_en,17,74
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 43),faq,cleaning,ur,11,82
+consultation mein kitna time lagta hai aur kya parking available hai? (140),faq,consultation,roman_ur,19,75
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 46),cancel,haircut,ur,10,81
+Mujhe apni kal 18:00 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,14,62
+Morning mein kitne baje open hotay hain for facial? (174),hours,facial,mixed_ur_en,12,57
+Can I book facial appointment Monday 16:30 baje? (174),book,facial,mixed_ur_en,20,54
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (159),faq,facial,mixed_ur_en,16,73
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 10:00 بجے کر دیں۔,reschedule,facial,ur,13,66
+Sana ki haircut appointment Friday 15:00 wali cancel kar dein. (156),cancel,haircut,mixed_ur_en,10,68
+Salon ki timings kya hain aur lunch break kab hota hai? (44),hours,facial,roman_ur,13,60
+Can I book haircut appointment kal 18:00 baje? (171),book,haircut,mixed_ur_en,11,52
+Mujhe apni Saturday 19:30 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,13,67
+Fatima ki consultation booking parso 11:30 ko reschedule karni hai. (155),reschedule,consultation,roman_ur,20,73
+Mujhe apni kal 18:00 wali dental checkup booking khatam karwani hai. (122),cancel,dental_checkup,roman_ur,13,74
+Saad ki cleaning appointment ka time change karke Friday 15:00 kar dein. (198),reschedule,cleaning,mixed_ur_en,18,78
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 11:30 بجے کر دیں۔,reschedule,facial,ur,20,67
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 10:00 بجے کر دیں۔,reschedule,dental_checkup,ur,13,78
+Can I book cleaning appointment parso 11:30 baje? (183),book,cleaning,mixed_ur_en,19,55
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 193),cancel,cleaning,ur,10,77
+Bata dein kal ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,17,57
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 196),faq,haircut,ur,18,87
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ),faq,cleaning,ur,12,71
+Sana ki haircut appointment Saturday 19:30 wali cancel kar dein. (126),cancel,haircut,mixed_ur_en,20,70
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 15:00 بجے کر دیں۔,reschedule,consultation,ur,20,67
+Saad ki cleaning appointment ka time change karke kal 18:00 kar dein.,reschedule,cleaning,mixed_ur_en,14,69
+Kya Tuesday 10:00 baje consultation mil sakta hai? Book karna hai. (200),book,consultation,roman_ur,12,72
+Kya Tuesday 10:00 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,19,61
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 18:00 بجے کر دیں۔,reschedule,dental_checkup,ur,16,78
+Morning mein kitne baje open hotay hain for dental checkup? (117),hours,dental_checkup,mixed_ur_en,14,65
+Iqra ki consultation appointment Tuesday 10:00 wali cancel kar dein.,cancel,consultation,mixed_ur_en,12,68
+Bata dein Monday ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,14,61
+Salon ki timings kya hain aur lunch break kab hota hai? (65),hours,consultation,roman_ur,11,60
+Kya Saturday 19:30 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,13,67
+Salon ki timings kya hain aur lunch break kab hota hai? (53),hours,cleaning,roman_ur,19,60
+Hamza ki facial appointment Monday 16:30 wali cancel kar dein.,cancel,facial,mixed_ur_en,15,62
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (69),faq,facial,mixed_ur_en,17,72
+Bata dein kal ko dental checkup karwane ke kitne paise lagain ge? (122),price,dental_checkup,roman_ur,14,71
+Morning mein kitne baje open hotay hain for dental checkup? (132),hours,dental_checkup,mixed_ur_en,10,65
+Bata dein Monday ko consultation karwane ke kitne paise lagain ge? (125),price,consultation,roman_ur,17,72
+Mujhe apni Saturday 19:30 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,17,65
+Iqra ki consultation appointment ka time change karke aaj 13:00 kar dein.,reschedule,consultation,mixed_ur_en,12,73
+Sana ki haircut appointment ka time change karke aaj 13:00 kar dein.,reschedule,haircut,mixed_ur_en,20,68
+براہ کرم بلال کے لیے پرسوں کو 16:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,19,70
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔ (نمبر 115),cancel,consultation,ur,12,77
+براہ کرم بلال کے لیے پرسوں کو 11:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,19,70
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (135),price,consultation,mixed_ur_en,20,80
+Salon ki timings kya hain aur lunch break kab hota hai?,hours,dental_checkup,roman_ur,15,55
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (39),price,facial,mixed_ur_en,17,73
+Bata dein Monday ko dental checkup karwane ke kitne paise lagain ge? (167),price,dental_checkup,roman_ur,17,74
+براہ کرم حمزہ کے لیے ہفتہ کو 13:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,11,63
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (189),faq,facial,mixed_ur_en,18,73
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 64),cancel,facial,ur,18,75
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں),faq,dental_checkup,ur,17,83
+Can I book facial appointment Friday 15:00 baje?,book,facial,mixed_ur_en,20,48
+Iqra ki consultation appointment aaj 13:00 wali cancel kar dein.,cancel,consultation,mixed_ur_en,14,64
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 106),cancel,haircut,ur,19,82
+Mujhe apni Saturday 19:30 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,12,66
+Salon ki timings kya hain aur lunch break kab hota hai? (50),hours,consultation,roman_ur,13,60
+Can I book cleaning appointment aaj 13:00 baje?,book,cleaning,mixed_ur_en,16,47
+Mujhe apni Saturday 19:30 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,12,71
+Mujhe apni Saturday 19:30 wali facial booking khatam karwani hai. (119),cancel,facial,roman_ur,15,71
+Mujhe apni Friday 15:00 wali cleaning booking khatam karwani hai. (128),cancel,cleaning,roman_ur,17,71
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (159),price,facial,mixed_ur_en,13,74
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 11:30 بجے کر دیں۔,reschedule,consultation,ur,11,68
+براہ کرم علی کے لیے پرسوں کو 10:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,17,64
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (75),price,consultation,mixed_ur_en,19,79
+consultation mein kitna time lagta hai aur kya parking available hai? (200),faq,consultation,roman_ur,13,75
+Fatima ki consultation booking Tuesday 10:00 ko reschedule karni hai.,reschedule,consultation,roman_ur,19,69
+براہ کرم سعد کے لیے ہفتہ کو 11:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,19,63
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (165),faq,consultation,mixed_ur_en,12,79
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 88),faq,cleaning,ur,20,81
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 10:00 بجے کر دیں۔,reschedule,dental_checkup,ur,11,79
+کیا اتوار یا ہفتہ کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,18,57
+Omar ki haircut booking Saturday 19:30 ko reschedule karni hai. (161),reschedule,haircut,roman_ur,15,69
+Morning mein kitne baje open hotay hain for dental checkup? (72),hours,dental_checkup,mixed_ur_en,10,64
+Kya Saturday 19:30 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,13,69
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (177),faq,dental_checkup,mixed_ur_en,17,81
+Can I book dental checkup appointment Monday 16:30 baje? (132),book,dental_checkup,mixed_ur_en,20,62
+براہ کرم علی کے لیے ہفتہ کو 18:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,10,63
+Saad ki cleaning appointment ka time change karke parso 11:30 kar dein. (183),reschedule,cleaning,mixed_ur_en,19,77
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 127),price,dental_checkup,ur,14,89
+کیا اتوار یا پرسوں کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,10,58
+Salon ki timings kya hain aur lunch break kab hota hai? (107),hours,dental_checkup,roman_ur,13,61
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (108),price,cleaning,mixed_ur_en,9,76
+Ayesha ki dental checkup appointment parso 11:30 wali cancel kar dein. (162),cancel,dental_checkup,mixed_ur_en,12,76
+Hamza ki facial appointment Saturday 19:30 wali cancel kar dein. (189),cancel,facial,mixed_ur_en,9,70
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (144),faq,facial,mixed_ur_en,11,73
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 157),cancel,dental_checkup,ur,19,90
+Bata dein parso ko dental checkup karwane ke kitne paise lagain ge? (197),price,dental_checkup,roman_ur,13,73
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 25),price,consultation,ur,10,75
+Bata dein kal ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,10,59
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ),faq,consultation,ur,11,71
+Can I book consultation appointment aaj 13:00 baje?,book,consultation,mixed_ur_en,10,51
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (39),faq,facial,mixed_ur_en,15,72
+براہ کرم عثمان کے لیے ہفتہ کو 10:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,16,76
+cleaning mein kitna time lagta hai aur kya parking available hai? (53),faq,cleaning,roman_ur,16,70
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 166),cancel,haircut,ur,18,82
+کیا اتوار یا ہفتہ کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,20,57
+Kya kal 18:00 baje facial mil sakta hai? Book karna hai. (164),book,facial,roman_ur,17,62
+Can I book consultation appointment parso 11:30 baje?,book,consultation,mixed_ur_en,18,53
+کیا اتوار یا پرسوں کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,19,59
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 112),faq,dental_checkup,ur,12,93
+Can I book dental checkup appointment Saturday 19:30 baje?,book,dental_checkup,mixed_ur_en,11,58
+Can I book cleaning appointment Friday 15:00 baje? (198),book,cleaning,mixed_ur_en,14,56
+براہ کرم بلال کے لیے پرسوں کو 15:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,15,70
+Can I book dental checkup appointment kal 18:00 baje? (192),book,dental_checkup,mixed_ur_en,9,59
+Nadia ki cleaning booking aaj 13:00 ko reschedule karni hai.,reschedule,cleaning,roman_ur,15,60
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (45),price,consultation,mixed_ur_en,10,79
+براہ کرم سعد کے لیے ہفتہ کو 19:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,19,63
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 139),price,facial,ur,20,76
+Kya Saturday 19:30 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,10,61
+کیا اتوار یا ہفتہ کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,18,56
+dental checkup mein kitna time lagta hai aur kya parking available hai? (62),faq,dental_checkup,roman_ur,17,76
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 11:30 بجے کر دیں۔,reschedule,facial,ur,14,66
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (105),faq,consultation,mixed_ur_en,15,79
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (96),faq,haircut,mixed_ur_en,11,73
+Hamza ki facial appointment kal 18:00 wali cancel kar dein.,cancel,facial,mixed_ur_en,12,59
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 10:00 بجے کر دیں۔,reschedule,facial,ur,13,67
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 19:30 بجے کر دیں۔,reschedule,haircut,ur,12,72
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (21),faq,haircut,mixed_ur_en,19,73
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 31),cancel,haircut,ur,16,82
+Kya Saturday 19:30 baje consultation mil sakta hai? Book karna hai. (140),book,consultation,roman_ur,17,73
+Salon ki timings kya hain aur lunch break kab hota hai? (125),hours,consultation,roman_ur,16,61
+کیا اتوار یا پرسوں کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,13,58
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (129),faq,facial,mixed_ur_en,17,73
+Usman ki dental checkup booking parso 11:30 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,20,68
+کیا اتوار یا ہفتہ کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,20,57
+Sana ki haircut appointment ka time change karke parso 11:30 kar dein.,reschedule,haircut,mixed_ur_en,17,70
+Mujhe apni Friday 15:00 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,18,69
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 19:30 بجے کر دیں۔,reschedule,cleaning,ur,9,68
+Iqra ki consultation appointment Tuesday 10:00 wali cancel kar dein. (165),cancel,consultation,mixed_ur_en,9,74
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 190),faq,consultation,ur,11,82
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (126),price,haircut,mixed_ur_en,14,75
+Kya Friday 15:00 baje haircut mil sakta hai? Book karna hai. (191),book,haircut,roman_ur,17,66
+dental checkup mein kitna time lagta hai aur kya parking available hai? (47),faq,dental_checkup,roman_ur,10,76
+Mujhe apni aaj 13:00 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,20,68
+Hamza ki facial appointment kal 18:00 wali cancel kar dein. (129),cancel,facial,mixed_ur_en,19,65
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (162),faq,dental_checkup,mixed_ur_en,13,81
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (147),price,dental_checkup,mixed_ur_en,13,82
+facial mein kitna time lagta hai aur kya parking available hai? (44),faq,facial,roman_ur,19,68
+Bata dein kal ko cleaning karwane ke kitne paise lagain ge? (143),price,cleaning,roman_ur,12,65
+Mujhe apni aaj 13:00 wali consultation booking khatam karwani hai. (110),cancel,consultation,roman_ur,12,72
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (42),faq,dental_checkup,mixed_ur_en,12,80
+براہ کرم سعد کے لیے پرسوں کو 13:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,17,64
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 18:00 بجے کر دیں۔,reschedule,dental_checkup,ur,20,79
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 64),price,facial,ur,18,75
+Iqra ki consultation appointment parso 11:30 wali cancel kar dein.,cancel,consultation,mixed_ur_en,11,66
+کیا اتوار یا ہفتہ کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,12,56
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔ (نمبر 58),cancel,cleaning,ur,19,75
+براہ کرم بلال کے لیے ہفتہ کو 19:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,9,69
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 199),cancel,facial,ur,11,77
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 85),price,consultation,ur,13,75
+Fatima ki consultation booking kal 18:00 ko reschedule karni hai. (185),reschedule,consultation,roman_ur,19,71
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 37),cancel,dental_checkup,ur,10,89
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (102),faq,dental_checkup,mixed_ur_en,20,81
+Saad ki cleaning appointment Friday 15:00 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,17,63
+dental checkup mein kitna time lagta hai aur kya parking available hai? (167),faq,dental_checkup,roman_ur,14,77
+Can I book facial appointment Saturday 19:30 baje? (189),book,facial,mixed_ur_en,11,56
+کیا اتوار یا پرسوں کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,15,57
+Bata dein parso ko consultation karwane ke kitne paise lagain ge? (155),price,consultation,roman_ur,13,71
+Hira ki facial booking Monday 16:30 ko reschedule karni hai.,reschedule,facial,roman_ur,16,60
+Morning mein kitne baje open hotay hain for dental checkup?,hours,dental_checkup,mixed_ur_en,18,59
+Hira ki facial booking aaj 13:00 ko reschedule karni hai.,reschedule,facial,roman_ur,15,57
+Morning mein kitne baje open hotay hain for cleaning? (168),hours,cleaning,mixed_ur_en,13,59
+Sana ki haircut appointment ka time change karke Tuesday 10:00 kar dein. (186),reschedule,haircut,mixed_ur_en,20,78
+cleaning mein kitna time lagta hai aur kya parking available hai? (83),faq,cleaning,roman_ur,19,70
+cleaning mein kitna time lagta hai aur kya parking available hai? (158),faq,cleaning,roman_ur,11,71
+Morning mein kitne baje open hotay hain for haircut? (21),hours,haircut,mixed_ur_en,12,57
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 178),faq,cleaning,ur,9,82
+Sana ki haircut appointment ka time change karke parso 11:30 kar dein. (141),reschedule,haircut,mixed_ur_en,18,76
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (120),price,consultation,mixed_ur_en,17,80
+haircut mein kitna time lagta hai aur kya parking available hai? (146),faq,haircut,roman_ur,11,70
+cleaning mein kitna time lagta hai aur kya parking available hai? (143),faq,cleaning,roman_ur,20,71
+Mujhe apni parso 11:30 wali cleaning booking khatam karwani hai. (113),cancel,cleaning,roman_ur,16,70
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔,cancel,cleaning,ur,19,65
+Kya kal 18:00 baje dental checkup mil sakta hai? Book karna hai. (122),book,dental_checkup,roman_ur,19,70
+کیا اتوار یا ہفتہ کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,14,56
+Sana ki haircut appointment ka time change karke Friday 15:00 kar dein. (156),reschedule,haircut,mixed_ur_en,20,77
+براہ کرم عثمان کے لیے پرسوں کو 13:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,11,77
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (144),price,facial,mixed_ur_en,12,74
+Kya Friday 15:00 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,18,61
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔,cancel,consultation,ur,20,66
+Mujhe apni Friday 15:00 wali consultation booking khatam karwani hai. (170),cancel,consultation,roman_ur,18,75
+براہ کرم علی کے لیے پرسوں کو 11:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,19,64
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 10:00 بجے کر دیں۔,reschedule,cleaning,ur,9,68
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 154),price,facial,ur,12,76
+haircut mein kitna time lagta hai aur kya parking available hai? (131),faq,haircut,roman_ur,12,70
+Iqra ki consultation appointment Monday 16:30 wali cancel kar dein. (195),cancel,consultation,mixed_ur_en,17,73
+Mujhe apni parso 11:30 wali consultation booking khatam karwani hai. (155),cancel,consultation,roman_ur,18,74
+Bata dein aaj ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,20,58
+کیا اتوار یا ہفتہ کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,16,56
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 13:00 بجے کر دیں۔,reschedule,consultation,ur,18,68
+Kya Tuesday 10:00 baje cleaning mil sakta hai? Book karna hai. (158),book,cleaning,roman_ur,17,68
+Hira ki facial booking kal 18:00 ko reschedule karni hai. (164),reschedule,facial,roman_ur,14,63
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (114),price,facial,mixed_ur_en,12,74
+معذرت، علی نہیں آ سکے گا، براہ کرم پرسوں کی مشورہ بکنگ ختم کر دیں۔ (نمبر 145),cancel,consultation,ur,18,77
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (141),price,haircut,mixed_ur_en,20,75
+Kya Monday 16:30 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,12,59
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 103),cancel,cleaning,ur,17,77
+Salon ki timings kya hain aur lunch break kab hota hai? (23),hours,cleaning,roman_ur,12,60
+کیا اتوار یا ہفتہ کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,15,57
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (198),faq,cleaning,mixed_ur_en,16,75
+consultation mein kitna time lagta hai aur kya parking available hai? (170),faq,consultation,roman_ur,13,75
+Kya parso 11:30 baje dental checkup mil sakta hai? Book karna hai. (197),book,dental_checkup,roman_ur,10,72
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 115),faq,consultation,ur,18,83
+facial mein kitna time lagta hai aur kya parking available hai? (134),faq,facial,roman_ur,13,69
+Mujhe apni Monday 16:30 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,12,69
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (156),faq,haircut,mixed_ur_en,19,74
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (153),faq,cleaning,mixed_ur_en,19,75
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (177),price,dental_checkup,mixed_ur_en,16,82
+براہ کرم حمزہ کے لیے پرسوں کو 13:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,10,64
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 142),faq,dental_checkup,ur,15,93
+Morning mein kitne baje open hotay hain for cleaning? (108),hours,cleaning,mixed_ur_en,11,59
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (192),faq,dental_checkup,mixed_ur_en,11,81
+Salon ki timings kya hain aur lunch break kab hota hai? (83),hours,cleaning,roman_ur,10,60
+Kya aaj 13:00 baje haircut mil sakta hai? Book karna hai. (131),book,haircut,roman_ur,13,63
+Salon ki timings kya hain aur lunch break kab hota hai? (182),hours,dental_checkup,roman_ur,13,61
+dental checkup mein kitna time lagta hai aur kya parking available hai? (137),faq,dental_checkup,roman_ur,9,77
+Morning mein kitne baje open hotay hain for facial? (39),hours,facial,mixed_ur_en,13,56
+Bata dein aaj ko consultation karwane ke kitne paise lagain ge? (110),price,consultation,roman_ur,13,69
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (117),faq,dental_checkup,mixed_ur_en,9,81
+Usman ki dental checkup booking Friday 15:00 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,12,69
+Iqra ki consultation appointment ka time change karke Monday 16:30 kar dein. (195),reschedule,consultation,mixed_ur_en,13,82
+haircut mein kitna time lagta hai aur kya parking available hai? (176),faq,haircut,roman_ur,20,70
+براہ کرم علی کے لیے پرسوں کو 13:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,11,64
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 154),faq,facial,ur,9,81
+consultation mein kitna time lagta hai aur kya parking available hai? (35),faq,consultation,roman_ur,18,74
+کیا اتوار یا ہفتہ کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,13,57
+کیا اتوار یا ہفتہ کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,20,57
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 16),price,haircut,ur,15,81
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 196),cancel,haircut,ur,12,82
+براہ کرم عثمان کے لیے پرسوں کو 16:30 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,11,77
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 199),faq,facial,ur,20,82
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (60),price,consultation,mixed_ur_en,16,79
+Mujhe apni kal 18:00 wali cleaning booking khatam karwani hai. (143),cancel,cleaning,roman_ur,9,68
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (126),faq,haircut,mixed_ur_en,17,74
+Ayesha ki dental checkup appointment Saturday 19:30 wali cancel kar dein. (147),cancel,dental_checkup,mixed_ur_en,17,79
+کیا اتوار یا ہفتہ کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,19,58
+Mujhe apni parso 11:30 wali dental checkup booking khatam karwani hai. (197),cancel,dental_checkup,roman_ur,17,76
+Iqra ki consultation appointment Monday 16:30 wali cancel kar dein.,cancel,consultation,mixed_ur_en,12,67
+Bata dein Monday ko haircut karwane ke kitne paise lagain ge? (146),price,haircut,roman_ur,16,67
+Mujhe apni aaj 13:00 wali cleaning booking khatam karwani hai. (173),cancel,cleaning,roman_ur,14,68
+براہ کرم سعد کے لیے پرسوں کو 15:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,19,64
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 18:00 بجے کر دیں۔,reschedule,haircut,ur,15,72
+haircut mein kitna time lagta hai aur kya parking available hai? (41),faq,haircut,roman_ur,15,69
+Fatima ki consultation booking parso 11:30 ko reschedule karni hai.,reschedule,consultation,roman_ur,11,67
+Morning mein kitne baje open hotay hain for consultation? (75),hours,consultation,mixed_ur_en,13,62
+Salon ki timings kya hain aur lunch break kab hota hai? (38),hours,cleaning,roman_ur,16,60
+Kya Monday 16:30 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,13,60
+Can I book dental checkup appointment Friday 15:00 baje? (177),book,dental_checkup,mixed_ur_en,17,62
+Ayesha ki dental checkup appointment ka time change karke aaj 13:00 kar dein. (117),reschedule,dental_checkup,mixed_ur_en,13,83
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 127),faq,dental_checkup,ur,20,94
+Mujhe apni aaj 13:00 wali dental checkup booking khatam karwani hai. (152),cancel,dental_checkup,roman_ur,10,74
+Bata dein Monday ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,15,68
+Usman ki dental checkup booking Monday 16:30 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,17,69
+براہ کرم حمزہ کے لیے ہفتہ کو 11:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,14,63
+Salon ki timings kya hain aur lunch break kab hota hai? (86),hours,haircut,roman_ur,15,60
+کیا اتوار یا پرسوں کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,16,57
+Bata dein Tuesday ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,10,67
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (63),price,cleaning,mixed_ur_en,20,75
+براہ کرم سعد کے لیے پرسوں کو 10:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,18,64
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 13:00 بجے کر دیں۔,reschedule,haircut,ur,11,73
+براہ کرم سعد کے لیے پرسوں کو 11:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,12,64
+Bata dein Saturday ko consultation karwane ke kitne paise lagain ge? (140),price,consultation,roman_ur,17,74
+Hira ki facial booking Tuesday 10:00 ko reschedule karni hai.,reschedule,facial,roman_ur,14,61
+Mujhe apni aaj 13:00 wali facial booking khatam karwani hai. (194),cancel,facial,roman_ur,10,66
+Usman ki dental checkup booking parso 11:30 ko reschedule karni hai. (197),reschedule,dental_checkup,roman_ur,15,74
+Can I book cleaning appointment Friday 15:00 baje?,book,cleaning,mixed_ur_en,11,50
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (51),faq,haircut,mixed_ur_en,20,73
+Morning mein kitne baje open hotay hain for haircut? (111),hours,haircut,mixed_ur_en,19,58
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔ (نمبر 178),cancel,cleaning,ur,14,76
+Kya kal 18:00 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,10,56
+Salon ki timings kya hain aur lunch break kab hota hai? (17),hours,dental_checkup,roman_ur,9,60
+Bata dein Tuesday ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,9,69
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 18:00 بجے کر دیں۔,reschedule,cleaning,ur,9,68
+cleaning mein kitna time lagta hai aur kya parking available hai? (38),faq,cleaning,roman_ur,20,70
+Bata dein Friday ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,13,66
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (183),faq,cleaning,mixed_ur_en,19,75
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (186),faq,haircut,mixed_ur_en,12,74
+براہ کرم سعد کے لیے ہفتہ کو 15:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,15,63
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 58),price,cleaning,ur,18,75
+Sana ki haircut appointment Monday 16:30 wali cancel kar dein. (111),cancel,haircut,mixed_ur_en,11,68
+cleaning mein kitna time lagta hai aur kya parking available hai? (113),faq,cleaning,roman_ur,15,71
+Salon ki timings kya hain aur lunch break kab hota hai? (140),hours,consultation,roman_ur,19,61
+براہ کرم علی کے لیے ہفتہ کو 19:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,19,63
+Sana ki haircut appointment ka time change karke Friday 15:00 kar dein.,reschedule,haircut,mixed_ur_en,20,71
+Salon ki timings kya hain aur lunch break kab hota hai? (47),hours,dental_checkup,roman_ur,10,60
+Morning mein kitne baje open hotay hain for dental checkup? (102),hours,dental_checkup,mixed_ur_en,11,65
+Mujhe apni aaj 13:00 wali haircut booking khatam karwani hai. (131),cancel,haircut,roman_ur,16,67
+Salon ki timings kya hain aur lunch break kab hota hai? (143),hours,cleaning,roman_ur,15,61
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 94),price,facial,ur,12,75
+Hira ki facial booking aaj 13:00 ko reschedule karni hai. (194),reschedule,facial,roman_ur,13,63
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 18:00 بجے کر دیں۔,reschedule,cleaning,ur,13,67
+Salon ki timings kya hain aur lunch break kab hota hai? (110),hours,consultation,roman_ur,15,61
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 11:30 بجے کر دیں۔,reschedule,haircut,ur,12,72
+Kya Saturday 19:30 baje dental checkup mil sakta hai? Book karna hai. (182),book,dental_checkup,roman_ur,13,75
+Can I book cleaning appointment parso 11:30 baje?,book,cleaning,mixed_ur_en,16,49
+Bata dein kal ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,15,65
+dental checkup mein kitna time lagta hai aur kya parking available hai? (17),faq,dental_checkup,roman_ur,18,76
+براہ کرم سعد کے لیے ہفتہ کو 18:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,11,63
+Saad ki cleaning appointment kal 18:00 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,18,60
+Saad ki cleaning appointment Saturday 19:30 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,20,65
+Can I book consultation appointment kal 18:00 baje? (150),book,consultation,mixed_ur_en,18,57
+براہ کرم بلال کے لیے ہفتہ کو 11:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,14,69
+Bata dein parso ko haircut karwane ke kitne paise lagain ge? (176),price,haircut,roman_ur,13,66
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 61),price,haircut,ur,16,81
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 151),faq,haircut,ur,18,88
+Mujhe apni Tuesday 10:00 wali cleaning booking khatam karwani hai. (158),cancel,cleaning,roman_ur,12,72
+Salon ki timings kya hain aur lunch break kab hota hai? (71),hours,haircut,roman_ur,16,60
+dental checkup mein kitna time lagta hai aur kya parking available hai? (32),faq,dental_checkup,roman_ur,16,76
+Salon ki timings kya hain aur lunch break kab hota hai? (170),hours,consultation,roman_ur,9,61
+Morning mein kitne baje open hotay hain for facial? (99),hours,facial,mixed_ur_en,13,56
+کیا اتوار یا ہفتہ کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,16,57
+براہ کرم حمزہ کے لیے پرسوں کو 15:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,19,64
+Kya aaj 13:00 baje cleaning mil sakta hai? Book karna hai. (173),book,cleaning,roman_ur,9,64
+Bata dein Friday ko facial karwane ke kitne paise lagain ge? (149),price,facial,roman_ur,18,66
+Bata dein Friday ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,14,61
+dental checkup mein kitna time lagta hai aur kya parking available hai? (152),faq,dental_checkup,roman_ur,18,77
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔ (نمبر 118),cancel,cleaning,ur,11,76
+Sana ki haircut appointment ka time change karke Monday 16:30 kar dein.,reschedule,haircut,mixed_ur_en,16,71
+کیا اتوار یا ہفتہ کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,13,56
+Salon ki timings kya hain aur lunch break kab hota hai? (35),hours,consultation,roman_ur,16,60
+Morning mein kitne baje open hotay hain for cleaning? (123),hours,cleaning,mixed_ur_en,15,59
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ),faq,facial,ur,16,70
+cleaning mein kitna time lagta hai aur kya parking available hai? (68),faq,cleaning,roman_ur,20,70
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 148),price,cleaning,ur,20,76
+براہ کرم حمزہ کے لیے پرسوں کو 10:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,9,64
+Saad ki cleaning appointment ka time change karke Monday 16:30 kar dein.,reschedule,cleaning,mixed_ur_en,19,72
+براہ کرم بلال کے لیے پرسوں کو 19:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,18,70
+Bata dein parso ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,9,67
+Salon ki timings kya hain aur lunch break kab hota hai? (77),hours,dental_checkup,roman_ur,15,60
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (123),faq,cleaning,mixed_ur_en,13,75
+Kya parso 11:30 baje haircut mil sakta hai? Book karna hai. (176),book,haircut,roman_ur,13,65
+Bata dein Tuesday ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,11,63
+Bata dein aaj ko dental checkup karwane ke kitne paise lagain ge? (152),price,dental_checkup,roman_ur,13,71
+کیا اتوار یا پرسوں کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,20,58
+Morning mein kitne baje open hotay hain for cleaning? (183),hours,cleaning,mixed_ur_en,17,59
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 85),faq,consultation,ur,13,82
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 19:30 بجے کر دیں۔,reschedule,cleaning,ur,18,67
+haircut mein kitna time lagta hai aur kya parking available hai? (56),faq,haircut,roman_ur,12,69
+Iqra ki consultation appointment ka time change karke parso 11:30 kar dein.,reschedule,consultation,mixed_ur_en,17,75
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (171),faq,haircut,mixed_ur_en,15,74
+کیا اتوار یا پرسوں کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,18,59
+کیا اتوار یا پرسوں کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,16,57
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (21),price,haircut,mixed_ur_en,18,74
+Kya kal 18:00 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,14,62
+Omar ki haircut booking parso 11:30 ko reschedule karni hai.,reschedule,haircut,roman_ur,13,60
+Morning mein kitne baje open hotay hain for consultation? (105),hours,consultation,mixed_ur_en,19,63
+Usman ki dental checkup booking aaj 13:00 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,11,66
+Kya Friday 15:00 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,14,59
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 19:30 بجے کر دیں۔,reschedule,dental_checkup,ur,17,79
+کیا اتوار یا ہفتہ کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,16,58
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (195),faq,consultation,mixed_ur_en,10,79
+Nadia ki cleaning booking aaj 13:00 ko reschedule karni hai. (173),reschedule,cleaning,roman_ur,19,66
+Morning mein kitne baje open hotay hain for haircut? (96),hours,haircut,mixed_ur_en,18,57
+کیا اتوار یا پرسوں کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,12,58
+Omar ki haircut booking Monday 16:30 ko reschedule karni hai. (146),reschedule,haircut,roman_ur,12,67
+Salon ki timings kya hain aur lunch break kab hota hai? (74),hours,facial,roman_ur,20,60
+براہ کرم سعد کے لیے پرسوں کو 19:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,18,64
+Can I book consultation appointment aaj 13:00 baje? (180),book,consultation,mixed_ur_en,10,57
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 106),faq,haircut,ur,15,87
+Fatima ki consultation booking aaj 13:00 ko reschedule karni hai. (110),reschedule,consultation,roman_ur,12,71
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 121),faq,haircut,ur,9,88
+Can I book cleaning appointment Tuesday 10:00 baje? (123),book,cleaning,mixed_ur_en,16,57
+معذرت، بلال نہیں آ سکے گا، براہ کرم ہفتہ کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 136),cancel,haircut,ur,9,82
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 97),cancel,dental_checkup,ur,11,89
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 19),price,facial,ur,12,75
+Morning mein kitne baje open hotay hain for haircut? (141),hours,haircut,mixed_ur_en,17,58
+Mujhe apni kal 18:00 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,17,68
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 79),price,facial,ur,16,75
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔,cancel,consultation,ur,11,65
+Kya parso 11:30 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,11,60
+Can I book dental checkup appointment parso 11:30 baje?,book,dental_checkup,mixed_ur_en,10,55
+Salon ki timings kya hain aur lunch break kab hota hai? (185),hours,consultation,roman_ur,13,61
+Fatima ki consultation booking aaj 13:00 ko reschedule karni hai.,reschedule,consultation,roman_ur,11,65
+Mujhe apni aaj 13:00 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,13,61
+کیا اتوار یا پرسوں کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,20,58
+Mujhe apni Tuesday 10:00 wali haircut booking khatam karwani hai. (116),cancel,haircut,roman_ur,15,71
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (84),faq,facial,mixed_ur_en,12,72
+Fatima ki consultation booking Saturday 19:30 ko reschedule karni hai. (140),reschedule,consultation,roman_ur,15,76
+Hamza ki facial appointment ka time change karke parso 11:30 kar dein.,reschedule,facial,mixed_ur_en,11,70
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (90),price,consultation,mixed_ur_en,13,79
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 70),price,consultation,ur,16,75
+consultation mein kitna time lagta hai aur kya parking available hai? (95),faq,consultation,roman_ur,10,74
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 91),cancel,haircut,ur,12,82
+Can I book facial appointment Friday 15:00 baje? (114),book,facial,mixed_ur_en,12,54
+Salon ki timings kya hain aur lunch break kab hota hai? (95),hours,consultation,roman_ur,18,60
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 154),cancel,facial,ur,10,76
+Bata dein Saturday ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,15,64
+Fatima ki consultation booking Monday 16:30 ko reschedule karni hai. (125),reschedule,consultation,roman_ur,17,74
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (138),faq,cleaning,mixed_ur_en,15,75
+Morning mein kitne baje open hotay hain for haircut? (36),hours,haircut,mixed_ur_en,20,57
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 193),price,cleaning,ur,9,76
+Nadia ki cleaning booking Tuesday 10:00 ko reschedule karni hai.,reschedule,cleaning,roman_ur,17,64
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ),faq,dental_checkup,ur,13,82
+Nadia ki cleaning booking Saturday 19:30 ko reschedule karni hai.,reschedule,cleaning,roman_ur,13,65
+Fatima ki consultation booking Saturday 19:30 ko reschedule karni hai.,reschedule,consultation,roman_ur,13,70
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (78),faq,cleaning,mixed_ur_en,12,74
+Morning mein kitne baje open hotay hain for dental checkup? (27),hours,dental_checkup,mixed_ur_en,11,64
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 79),cancel,facial,ur,20,76
+Can I book facial appointment Saturday 19:30 baje?,book,facial,mixed_ur_en,12,50
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 91),faq,haircut,ur,13,87
+Can I book haircut appointment Friday 15:00 baje?,book,haircut,mixed_ur_en,18,49
+Morning mein kitne baje open hotay hain for facial? (69),hours,facial,mixed_ur_en,18,56
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 133),faq,cleaning,ur,12,83
+براہ کرم علی کے لیے ہفتہ کو 16:30 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,19,63
+Salon ki timings kya hain aur lunch break kab hota hai? (68),hours,cleaning,roman_ur,20,60
+Can I book dental checkup appointment kal 18:00 baje?,book,dental_checkup,mixed_ur_en,20,53
+Bata dein Friday ko cleaning karwane ke kitne paise lagain ge? (128),price,cleaning,roman_ur,20,68
+Usman ki dental checkup booking Saturday 19:30 ko reschedule karni hai. (182),reschedule,dental_checkup,roman_ur,15,77
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 52),price,dental_checkup,ur,15,88
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 187),faq,dental_checkup,ur,12,94
+Mujhe apni Tuesday 10:00 wali facial booking khatam karwani hai. (179),cancel,facial,roman_ur,12,70
+کیا اتوار یا پرسوں کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,14,57
+Iqra ki consultation appointment kal 18:00 wali cancel kar dein. (150),cancel,consultation,mixed_ur_en,9,70
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 28),price,cleaning,ur,19,75
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 199),price,facial,ur,12,76
+Sana ki haircut appointment Tuesday 10:00 wali cancel kar dein. (186),cancel,haircut,mixed_ur_en,16,69
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 34),price,facial,ur,17,75
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 49),price,facial,ur,16,75
+کیا اتوار یا پرسوں کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,10,57
+Bata dein kal ko consultation karwane ke kitne paise lagain ge? (185),price,consultation,roman_ur,10,69
+Bata dein Saturday ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,19,63
+Kya Monday 16:30 baje haircut mil sakta hai? Book karna hai. (146),book,haircut,roman_ur,19,66
+Can I book dental checkup appointment Friday 15:00 baje?,book,dental_checkup,mixed_ur_en,13,56
+Omar ki haircut booking Tuesday 10:00 ko reschedule karni hai.,reschedule,haircut,roman_ur,19,62
+Bata dein kal ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,12,58
+Morning mein kitne baje open hotay hain for consultation? (195),hours,consultation,mixed_ur_en,18,63
+Can I book dental checkup appointment Saturday 19:30 baje? (147),book,dental_checkup,mixed_ur_en,11,64
+Salon ki timings kya hain aur lunch break kab hota hai? (137),hours,dental_checkup,roman_ur,15,61
+براہ کرم عثمان کے لیے پرسوں کو 19:30 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,12,77
+Morning mein kitne baje open hotay hain for consultation? (60),hours,consultation,mixed_ur_en,11,62
+Bata dein parso ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,18,59
+Salon ki timings kya hain aur lunch break kab hota hai? (155),hours,consultation,roman_ur,17,61
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (120),faq,consultation,mixed_ur_en,16,79
+Mujhe apni kal 18:00 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,9,66
+Morning mein kitne baje open hotay hain for dental checkup? (42),hours,dental_checkup,mixed_ur_en,13,64
+Can I book consultation appointment Friday 15:00 baje?,book,consultation,mixed_ur_en,17,54
+Mujhe apni Tuesday 10:00 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,15,64
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (111),faq,haircut,mixed_ur_en,9,74
+facial mein kitna time lagta hai aur kya parking available hai? (74),faq,facial,roman_ur,20,68
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (24),faq,facial,mixed_ur_en,12,72
+کیا اتوار یا ہفتہ کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,16,56
+Sana ki haircut appointment ka time change karke kal 18:00 kar dein. (171),reschedule,haircut,mixed_ur_en,17,74
+Bata dein Saturday ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,14,70
+dental checkup mein kitna time lagta hai aur kya parking available hai? (92),faq,dental_checkup,roman_ur,14,76
+facial mein kitna time lagta hai aur kya parking available hai? (29),faq,facial,roman_ur,16,68
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 37),faq,dental_checkup,ur,20,93
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 19:30 بجے کر دیں۔,reschedule,consultation,ur,14,68
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 13:00 بجے کر دیں۔,reschedule,consultation,ur,10,67
+Mujhe apni Tuesday 10:00 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,17,72
+Nadia ki cleaning booking Monday 16:30 ko reschedule karni hai. (188),reschedule,cleaning,roman_ur,18,69
+Mujhe apni Friday 15:00 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,15,64
+Morning mein kitne baje open hotay hain for haircut? (156),hours,haircut,mixed_ur_en,11,58
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (171),price,haircut,mixed_ur_en,19,75
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ),price,facial,ur,18,65
+Salon ki timings kya hain aur lunch break kab hota hai? (116),hours,haircut,roman_ur,15,61
+Bata dein Saturday ko haircut karwane ke kitne paise lagain ge? (161),price,haircut,roman_ur,20,69
+Iqra ki consultation appointment Friday 15:00 wali cancel kar dein.,cancel,consultation,mixed_ur_en,14,67
+کیا اتوار یا ہفتہ کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,20,57
+کیا اتوار یا ہفتہ کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,18,56
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (195),price,consultation,mixed_ur_en,11,80
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (156),price,haircut,mixed_ur_en,12,75
+Iqra ki consultation appointment ka time change karke parso 11:30 kar dein. (120),reschedule,consultation,mixed_ur_en,14,81
+Ayesha ki dental checkup appointment ka time change karke kal 18:00 kar dein. (192),reschedule,dental_checkup,mixed_ur_en,17,83
+Kya Friday 15:00 baje dental checkup mil sakta hai? Book karna hai. (107),book,dental_checkup,roman_ur,9,73
+Mujhe apni Saturday 19:30 wali haircut booking khatam karwani hai. (161),cancel,haircut,roman_ur,18,72
+Iqra ki consultation appointment parso 11:30 wali cancel kar dein. (120),cancel,consultation,mixed_ur_en,9,72
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain?,faq,consultation,mixed_ur_en,19,73
+Mujhe apni Tuesday 10:00 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,11,70
+Kya Tuesday 10:00 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,9,62
+Bata dein Saturday ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,15,68
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 16:30 بجے کر دیں۔,reschedule,facial,ur,19,66
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 169),faq,facial,ur,15,82
+Bata dein Monday ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,10,66
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 163),cancel,cleaning,ur,18,77
+Sana ki haircut appointment ka time change karke Saturday 19:30 kar dein.,reschedule,haircut,mixed_ur_en,10,73
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (186),price,haircut,mixed_ur_en,10,75
+Salon ki timings kya hain aur lunch break kab hota hai? (5),hours,consultation,roman_ur,18,59
+Saad ki cleaning appointment aaj 13:00 wali cancel kar dein. (138),cancel,cleaning,mixed_ur_en,20,66
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال),price,haircut,ur,14,71
+Omar ki haircut booking parso 11:30 ko reschedule karni hai. (176),reschedule,haircut,roman_ur,15,66
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (138),price,cleaning,mixed_ur_en,10,76
+Kya Monday 16:30 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,19,67
+Fatima ki consultation booking Friday 15:00 ko reschedule karni hai. (170),reschedule,consultation,roman_ur,13,74
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (129),price,facial,mixed_ur_en,16,74
+Mujhe apni Saturday 19:30 wali dental checkup booking khatam karwani hai. (182),cancel,dental_checkup,roman_ur,11,79
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 157),faq,dental_checkup,ur,15,94
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 163),faq,cleaning,ur,15,83
+Can I book facial appointment parso 11:30 baje?,book,facial,mixed_ur_en,15,47
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 11:30 بجے کر دیں۔,reschedule,cleaning,ur,13,68
+Can I book haircut appointment aaj 13:00 baje?,book,haircut,mixed_ur_en,12,46
+براہ کرم سعد کے لیے ہفتہ کو 10:00 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,19,63
+Bata dein Tuesday ko cleaning karwane ke kitne paise lagain ge? (158),price,cleaning,roman_ur,11,69
+کیا اتوار یا پرسوں کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,18,59
+Salon ki timings kya hain aur lunch break kab hota hai? (89),hours,facial,roman_ur,18,60
+facial mein kitna time lagta hai aur kya parking available hai? (104),faq,facial,roman_ur,10,69
+براہ کرم عثمان کے لیے پرسوں کو 18:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,13,77
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 184),cancel,facial,ur,19,76
+Mujhe apni Monday 16:30 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,11,71
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 82),faq,dental_checkup,ur,16,92
+Bata dein Friday ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,19,62
+Nadia ki cleaning booking kal 18:00 ko reschedule karni hai.,reschedule,cleaning,roman_ur,13,60
+معذرت، بلال نہیں آ سکے گا، براہ کرم پرسوں کی بال کٹوانے بکنگ ختم کر دیں۔ (نمبر 121),cancel,haircut,ur,15,83
+Kya Saturday 19:30 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,16,63
+Morning mein kitne baje open hotay hain for haircut? (66),hours,haircut,mixed_ur_en,13,57
+Omar ki haircut booking aaj 13:00 ko reschedule karni hai.,reschedule,haircut,roman_ur,13,58
+Hamza ki facial appointment ka time change karke Friday 15:00 kar dein.,reschedule,facial,mixed_ur_en,13,71
+Bata dein aaj ko dental checkup karwane ke kitne paise lagain ge?,price,dental_checkup,roman_ur,14,65
+معذرت، سعد نہیں آ سکے گا، براہ کرم ہفتہ کی صفائی بکنگ ختم کر دیں۔ (نمبر 148),cancel,cleaning,ur,17,76
+Hamza ki facial appointment ka time change karke kal 18:00 kar dein.,reschedule,facial,mixed_ur_en,17,68
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 34),cancel,facial,ur,10,75
+Bata dein Tuesday ko haircut karwane ke kitne paise lagain ge? (116),price,haircut,roman_ur,19,68
+Morning mein kitne baje open hotay hain for cleaning? (48),hours,cleaning,mixed_ur_en,19,58
+Sana ki haircut appointment Saturday 19:30 wali cancel kar dein.,cancel,haircut,mixed_ur_en,17,64
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 139),faq,facial,ur,14,82
+Iqra ki consultation appointment ka time change karke Tuesday 10:00 kar dein. (165),reschedule,consultation,mixed_ur_en,18,83
+Salon ki timings kya hain aur lunch break kab hota hai? (92),hours,dental_checkup,roman_ur,10,60
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 67),faq,dental_checkup,ur,18,93
+کیا اتوار یا پرسوں کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,15,57
+براہ کرم سعد کے لیے ہفتہ کو 16:30 بجے صفائی کا ٹائم فکس کر دیں۔,book,cleaning,ur,12,63
+facial mein kitna time lagta hai aur kya parking available hai? (119),faq,facial,roman_ur,15,69
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد),price,cleaning,ur,13,65
+کیا اتوار یا ہفتہ کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,18,57
+Omar ki haircut booking Monday 16:30 ko reschedule karni hai.,reschedule,haircut,roman_ur,19,61
+consultation mein kitna time lagta hai aur kya parking available hai? (20),faq,consultation,roman_ur,12,74
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 16:30 بجے کر دیں۔,reschedule,cleaning,ur,10,67
+کیا اتوار یا پرسوں کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,17,59
+Ayesha ki dental checkup appointment Tuesday 10:00 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,16,72
+Hamza ki facial appointment ka time change karke Tuesday 10:00 kar dein. (144),reschedule,facial,mixed_ur_en,15,78
+Morning mein kitne baje open hotay hain for facial? (189),hours,facial,mixed_ur_en,12,57
+Mujhe apni Friday 15:00 wali haircut booking khatam karwani hai. (191),cancel,haircut,roman_ur,18,70
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔ (نمبر 133),cancel,cleaning,ur,12,77
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 67),price,dental_checkup,ur,12,88
+Ayesha ki dental checkup appointment ka time change karke parso 11:30 kar dein. (162),reschedule,dental_checkup,mixed_ur_en,10,85
+Fatima ki consultation booking Tuesday 10:00 ko reschedule karni hai. (200),reschedule,consultation,roman_ur,19,75
+کیا اتوار یا پرسوں کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,12,57
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 40),faq,consultation,ur,16,81
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 82),cancel,dental_checkup,ur,19,88
+Morning mein kitne baje open hotay hain for dental checkup? (162),hours,dental_checkup,mixed_ur_en,9,65
+Kya aaj 13:00 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,10,58
+Bata dein aaj ko haircut karwane ke kitne paise lagain ge? (131),price,haircut,roman_ur,13,64
+cleaning mein kitna time lagta hai aur kya parking available hai? (23),faq,cleaning,roman_ur,12,70
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 130),cancel,consultation,ur,20,76
+Kya Monday 16:30 baje cleaning mil sakta hai? Book karna hai.,book,cleaning,roman_ur,14,61
+Salon ki timings kya hain aur lunch break kab hota hai? (167),hours,dental_checkup,roman_ur,11,61
+Bata dein Tuesday ko facial karwane ke kitne paise lagain ge? (179),price,facial,roman_ur,16,67
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 130),faq,consultation,ur,18,82
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 13:00 بجے کر دیں۔,reschedule,cleaning,ur,9,68
+Can I book haircut appointment Monday 16:30 baje? (111),book,haircut,mixed_ur_en,15,55
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 172),price,dental_checkup,ur,16,89
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 15:00 بجے کر دیں۔,reschedule,dental_checkup,ur,16,79
+Salon ki timings kya hain aur lunch break kab hota hai? (59),hours,facial,roman_ur,19,60
+Bata dein aaj ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,10,59
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 19:30 بجے کر دیں۔,reschedule,haircut,ur,11,73
+Morning mein kitne baje open hotay hain for consultation? (30),hours,consultation,mixed_ur_en,17,62
+Salon ki timings kya hain aur lunch break kab hota hai? (158),hours,cleaning,roman_ur,16,61
+facial mein kitna time lagta hai aur kya parking available hai? (59),faq,facial,roman_ur,11,68
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 19:30 بجے کر دیں۔,reschedule,consultation,ur,9,67
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 109),cancel,facial,ur,10,77
+Hira ki facial booking parso 11:30 ko reschedule karni hai. (134),reschedule,facial,roman_ur,10,65
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (75),faq,consultation,mixed_ur_en,16,78
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain?,price,cleaning,mixed_ur_en,18,70
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 196),price,haircut,ur,18,82
+Morning mein kitne baje open hotay hain for facial? (84),hours,facial,mixed_ur_en,18,56
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (30),faq,consultation,mixed_ur_en,18,78
+Ayesha ki dental checkup appointment Monday 16:30 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,15,71
+Omar ki haircut booking Tuesday 10:00 ko reschedule karni hai. (116),reschedule,haircut,roman_ur,14,68
+Morning mein kitne baje open hotay hain for consultation? (45),hours,consultation,mixed_ur_en,20,62
+براہ کرم عثمان کے لیے ہفتہ کو 19:30 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,13,76
+cleaning mein kitna time lagta hai aur kya parking available hai?,faq,cleaning,roman_ur,16,65
+Sana ki haircut appointment ka time change karke Saturday 19:30 kar dein. (126),reschedule,haircut,mixed_ur_en,14,79
+Sana ki haircut appointment kal 18:00 wali cancel kar dein. (171),cancel,haircut,mixed_ur_en,18,65
+dental checkup mein kitna time lagta hai aur kya parking available hai? (197),faq,dental_checkup,roman_ur,12,77
+Iqra ki consultation appointment ka time change karke Tuesday 10:00 kar dein.,reschedule,consultation,mixed_ur_en,20,77
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 10:00 بجے کر دیں۔,reschedule,cleaning,ur,11,67
+Can I book haircut appointment kal 18:00 baje?,book,haircut,mixed_ur_en,12,46
+facial mein kitna time lagta hai aur kya parking available hai? (164),faq,facial,roman_ur,14,69
+Can I book dental checkup appointment aaj 13:00 baje? (117),book,dental_checkup,mixed_ur_en,14,59
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 16:30 بجے کر دیں۔,reschedule,facial,ur,14,67
+Usman ki dental checkup booking Tuesday 10:00 ko reschedule karni hai.,reschedule,dental_checkup,roman_ur,12,70
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 160),faq,consultation,ur,11,82
+Salon ki timings kya hain aur lunch break kab hota hai? (26),hours,haircut,roman_ur,10,60
+Can I book facial appointment aaj 13:00 baje?,book,facial,mixed_ur_en,20,45
+Ayesha ki dental checkup appointment Friday 15:00 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,10,71
+Bata dein Saturday ko facial karwane ke kitne paise lagain ge? (119),price,facial,roman_ur,16,68
+Morning mein kitne baje open hotay hain for haircut? (81),hours,haircut,mixed_ur_en,16,57
+Ayesha ki dental checkup appointment Monday 16:30 wali cancel kar dein. (132),cancel,dental_checkup,mixed_ur_en,11,77
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain?,faq,cleaning,mixed_ur_en,16,69
+Mujhe apni Friday 15:00 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,12,63
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 130),price,consultation,ur,13,76
+Salon ki timings kya hain aur lunch break kab hota hai? (41),hours,haircut,roman_ur,12,60
+Mujhe apni Monday 16:30 wali dental checkup booking khatam karwani hai. (167),cancel,dental_checkup,roman_ur,10,77
+براہ کرم بلال کے لیے ہفتہ کو 15:00 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,15,69
+Can I book consultation appointment Friday 15:00 baje? (135),book,consultation,mixed_ur_en,18,60
+Can I book dental checkup appointment Monday 16:30 baje?,book,dental_checkup,mixed_ur_en,20,56
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 88),price,cleaning,ur,18,75
+dental checkup mein kitna time lagta hai aur kya parking available hai? (77),faq,dental_checkup,roman_ur,13,76
+Kya parso 11:30 baje cleaning mil sakta hai? Book karna hai. (113),book,cleaning,roman_ur,10,66
+Kya Tuesday 10:00 baje facial mil sakta hai? Book karna hai. (179),book,facial,roman_ur,17,66
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (18),price,cleaning,mixed_ur_en,20,75
+Ayesha ki dental checkup appointment parso 11:30 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,13,70
+Morning mein kitne baje open hotay hain for facial? (144),hours,facial,mixed_ur_en,9,57
+Kya parso 11:30 baje facial mil sakta hai? Book karna hai. (134),book,facial,roman_ur,15,64
+Kya Friday 15:00 baje facial mil sakta hai? Book karna hai. (149),book,facial,roman_ur,15,65
+Bata dein kal ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,14,63
+Hamza ki facial appointment Saturday 19:30 wali cancel kar dein.,cancel,facial,mixed_ur_en,10,64
+Can I book cleaning appointment kal 18:00 baje?,book,cleaning,mixed_ur_en,9,47
+haircut mein kitna time lagta hai aur kya parking available hai?,faq,haircut,roman_ur,19,64
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (123),price,cleaning,mixed_ur_en,15,76
+Bata dein parso ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,11,61
+Salon ki timings kya hain aur lunch break kab hota hai? (101),hours,haircut,roman_ur,9,61
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 193),faq,cleaning,ur,16,83
+Morning mein kitne baje open hotay hain for facial? (54),hours,facial,mixed_ur_en,12,56
+Hamza ki facial appointment Tuesday 10:00 wali cancel kar dein.,cancel,facial,mixed_ur_en,9,63
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 91),price,haircut,ur,17,81
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (33),price,cleaning,mixed_ur_en,14,75
+Salon ki timings kya hain aur lunch break kab hota hai? (32),hours,dental_checkup,roman_ur,11,60
+Morning mein kitne baje open hotay hain for haircut? (126),hours,haircut,mixed_ur_en,13,58
+معذرت، سعد نہیں آ سکے گا، براہ کرم پرسوں کی صفائی بکنگ ختم کر دیں۔,cancel,cleaning,ur,16,66
+Saad ki cleaning appointment ka time change karke Saturday 19:30 kar dein. (168),reschedule,cleaning,mixed_ur_en,10,80
+Morning mein kitne baje open hotay hain for facial? (114),hours,facial,mixed_ur_en,16,57
+Salon ki timings kya hain aur lunch break kab hota hai? (200),hours,consultation,roman_ur,13,61
+Kya parso 11:30 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,12,59
+Mujhe apni Tuesday 10:00 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,11,65
+Hira ki facial booking Tuesday 10:00 ko reschedule karni hai. (179),reschedule,facial,roman_ur,17,67
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (150),price,consultation,mixed_ur_en,17,80
+Can I book facial appointment kal 18:00 baje? (129),book,facial,mixed_ur_en,17,51
+Mujhe apni parso 11:30 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,12,68
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 142),cancel,dental_checkup,ur,14,89
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain?,price,haircut,mixed_ur_en,20,69
+Morning mein kitne baje open hotay hain for consultation? (165),hours,consultation,mixed_ur_en,12,63
+براہ کرم عثمان کے لیے ہفتہ کو 11:30 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,17,76
+Salon ki timings kya hain aur lunch break kab hota hai? (194),hours,facial,roman_ur,12,61
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 55),faq,consultation,ur,17,82
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 58),faq,cleaning,ur,16,81
+Saad ki cleaning appointment Tuesday 10:00 wali cancel kar dein.,cancel,cleaning,mixed_ur_en,18,64
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 79),faq,facial,ur,19,81
+براہ کرم حمزہ کے لیے ہفتہ کو 18:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,17,63
+Morning mein kitne baje open hotay hain for cleaning? (138),hours,cleaning,mixed_ur_en,17,59
+Salon ki timings kya hain aur lunch break kab hota hai? (119),hours,facial,roman_ur,19,61
+کیا اتوار یا پرسوں کو 16:30 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,9,59
+Can I book haircut appointment Saturday 19:30 baje? (126),book,haircut,mixed_ur_en,11,57
+Can I book consultation appointment Monday 16:30 baje? (195),book,consultation,mixed_ur_en,16,60
+Mujhe apni Monday 16:30 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,19,65
+Morning mein kitne baje open hotay hain for dental checkup? (147),hours,dental_checkup,mixed_ur_en,14,65
+Can I book cleaning appointment Saturday 19:30 baje?,book,cleaning,mixed_ur_en,18,52
+Saad ki cleaning appointment Saturday 19:30 wali cancel kar dein. (168),cancel,cleaning,mixed_ur_en,15,71
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 61),faq,haircut,ur,19,87
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 124),price,facial,ur,20,76
+Nadia ki cleaning booking Tuesday 10:00 ko reschedule karni hai. (158),reschedule,cleaning,roman_ur,19,70
+Ayesha ki dental checkup appointment Friday 15:00 wali cancel kar dein. (177),cancel,dental_checkup,mixed_ur_en,20,77
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 103),faq,cleaning,ur,12,83
+Bata dein Friday ko haircut karwane ke kitne paise lagain ge? (191),price,haircut,roman_ur,19,67
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 172),cancel,dental_checkup,ur,17,89
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 76),price,haircut,ur,15,81
+Ayesha ki dental checkup appointment Saturday 19:30 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,12,73
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (174),price,facial,mixed_ur_en,9,74
+Omar ki haircut booking Saturday 19:30 ko reschedule karni hai.,reschedule,haircut,roman_ur,17,63
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 16:30 بجے کر دیں۔,reschedule,consultation,ur,15,68
+Mujhe apni Friday 15:00 wali cleaning booking khatam karwani hai.,cancel,cleaning,roman_ur,20,65
+Morning mein kitne baje open hotay hain for haircut?,hours,haircut,mixed_ur_en,12,52
+کیا اتوار یا پرسوں کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,16,59
+براہ کرم حمزہ کے لیے ہفتہ کو 16:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,18,63
+Ayesha ki dental checkup appointment kal 18:00 wali cancel kar dein.,cancel,dental_checkup,mixed_ur_en,20,68
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 175),price,consultation,ur,18,76
+Morning mein kitne baje open hotay hain for cleaning? (153),hours,cleaning,mixed_ur_en,12,59
+Saad ki cleaning appointment ka time change karke Tuesday 10:00 kar dein.,reschedule,cleaning,mixed_ur_en,10,73
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 31),faq,haircut,ur,10,87
+Ayesha ki dental checkup appointment ka time change karke Tuesday 10:00 kar dein.,reschedule,dental_checkup,mixed_ur_en,15,81
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (54),price,facial,mixed_ur_en,20,73
+Can I book dental checkup appointment Tuesday 10:00 baje?,book,dental_checkup,mixed_ur_en,20,57
+haircut mein kitna time lagta hai aur kya parking available hai? (71),faq,haircut,roman_ur,17,69
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 10:00 بجے کر دیں۔,reschedule,consultation,ur,11,68
+Bata dein Friday ko dental checkup karwane ke kitne paise lagain ge? (107),price,dental_checkup,roman_ur,16,74
+Can I book facial appointment aaj 13:00 baje? (159),book,facial,mixed_ur_en,9,51
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 145),faq,consultation,ur,16,83
+Morning mein kitne baje open hotay hain for dental checkup? (192),hours,dental_checkup,mixed_ur_en,11,65
+dental checkup mein kitna time lagta hai aur kya parking available hai?,faq,dental_checkup,roman_ur,16,71
+Iqra ki consultation appointment ka time change karke Friday 15:00 kar dein.,reschedule,consultation,mixed_ur_en,20,76
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 19:30 بجے کر دیں۔,reschedule,facial,ur,19,66
+کیا اتوار یا پرسوں کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,17,58
+Kya aap ke clinic mein facial ke instruments sterilized hotay hain? (114),faq,facial,mixed_ur_en,15,73
+Morning mein kitne baje open hotay hain for cleaning? (33),hours,cleaning,mixed_ur_en,9,58
+Bata dein aaj ko cleaning karwane ke kitne paise lagain ge? (173),price,cleaning,roman_ur,10,65
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (87),faq,dental_checkup,mixed_ur_en,10,80
+Iqra ki consultation appointment aaj 13:00 wali cancel kar dein. (180),cancel,consultation,mixed_ur_en,13,70
+Fatima ki consultation booking Friday 15:00 ko reschedule karni hai.,reschedule,consultation,roman_ur,18,68
+Saad ki cleaning appointment Friday 15:00 wali cancel kar dein. (198),cancel,cleaning,mixed_ur_en,13,69
+براہ کرم حمزہ کے لیے پرسوں کو 16:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,11,64
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 10:00 بجے کر دیں۔,reschedule,haircut,ur,9,73
+کیا اتوار یا پرسوں کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,14,57
+Mujhe apni Monday 16:30 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,17,64
+براہ کرم علی کے لیے ہفتہ کو 15:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,13,63
+Kya Saturday 19:30 baje facial mil sakta hai? Book karna hai. (119),book,facial,roman_ur,19,67
+Iqra ki consultation appointment ka time change karke Saturday 19:30 kar dein.,reschedule,consultation,mixed_ur_en,12,78
+کیا اتوار یا پرسوں کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,17,58
+Can I book facial appointment Tuesday 10:00 baje?,book,facial,mixed_ur_en,15,49
+کیا اتوار یا ہفتہ کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,19,56
+Kya aaj 13:00 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,15,64
+Can I book facial appointment Tuesday 10:00 baje? (144),book,facial,mixed_ur_en,10,55
+Can I book consultation appointment parso 11:30 baje? (120),book,consultation,mixed_ur_en,16,59
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 13:00 بجے کر دیں۔,reschedule,facial,ur,11,67
+Salon ki timings kya hain aur lunch break kab hota hai? (128),hours,cleaning,roman_ur,15,61
+کیا اتوار یا ہفتہ کو 18:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,19,57
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 151),price,haircut,ur,18,82
+براہ کرم علی کے لیے ہفتہ کو 10:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,17,63
+Hamza ki facial appointment ka time change karke aaj 13:00 kar dein.,reschedule,facial,mixed_ur_en,20,68
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain? (72),faq,dental_checkup,mixed_ur_en,16,80
+براہ کرم عثمان کے لیے ہفتہ کو 18:00 بجے دانتوں کا چیک اپ کا ٹائم فکس کر دیں۔,book,dental_checkup,ur,13,76
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 166),price,haircut,ur,9,82
+Salon ki timings kya hain aur lunch break kab hota hai? (176),hours,haircut,roman_ur,16,61
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔,cancel,dental_checkup,ur,20,78
+haircut mein kitna time lagta hai aur kya parking available hai? (161),faq,haircut,roman_ur,9,70
+Morning mein kitne baje open hotay hain for haircut? (171),hours,haircut,mixed_ur_en,17,58
+Usman ki dental checkup booking Tuesday 10:00 ko reschedule karni hai. (137),reschedule,dental_checkup,roman_ur,14,76
+consultation mein kitna time lagta hai aur kya parking available hai? (155),faq,consultation,roman_ur,10,75
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (132),price,dental_checkup,mixed_ur_en,13,82
+Hamza ki facial appointment aaj 13:00 wali cancel kar dein.,cancel,facial,mixed_ur_en,10,59
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 15:00 بجے کر دیں۔,reschedule,dental_checkup,ur,17,78
+Kya parso 11:30 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,20,58
+Kya facial ki fee mein consultation shamil hai ya alag charges hain?,price,facial,mixed_ur_en,13,68
+کیا اتوار یا ہفتہ کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,9,57
+Morning mein kitne baje open hotay hain for dental checkup? (57),hours,dental_checkup,mixed_ur_en,17,64
+Bata dein Saturday ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,18,62
+Saad ki cleaning appointment ka time change karke Saturday 19:30 kar dein.,reschedule,cleaning,mixed_ur_en,9,74
+Mujhe apni aaj 13:00 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,10,60
+Kya parso 11:30 baje consultation mil sakta hai? Book karna hai. (155),book,consultation,roman_ur,16,70
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 160),price,consultation,ur,9,76
+Sana ki haircut appointment parso 11:30 wali cancel kar dein.,cancel,haircut,mixed_ur_en,12,61
+کیا اتوار یا پرسوں کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (بلال),hours,haircut,ur,16,58
+Morning mein kitne baje open hotay hain for cleaning? (63),hours,cleaning,mixed_ur_en,10,58
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 187),price,dental_checkup,ur,15,89
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 11:30 بجے کر دیں۔,reschedule,dental_checkup,ur,9,79
+Mujhe apni Tuesday 10:00 wali dental checkup booking khatam karwani hai. (137),cancel,dental_checkup,roman_ur,18,78
+Hamza ki facial appointment ka time change karke aaj 13:00 kar dein. (159),reschedule,facial,mixed_ur_en,12,74
+کیا اتوار یا ہفتہ کو 19:30 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,12,56
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (150),faq,consultation,mixed_ur_en,15,79
+Mujhe apni parso 11:30 wali haircut booking khatam karwani hai.,cancel,haircut,roman_ur,10,63
+Ayesha ki dental checkup appointment ka time change karke aaj 13:00 kar dein.,reschedule,dental_checkup,mixed_ur_en,17,77
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 160),cancel,consultation,ur,10,76
+Kya haircut ki fee mein consultation shamil hai ya alag charges hain? (51),price,haircut,mixed_ur_en,11,74
+کیا مشورہ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 70),faq,consultation,ur,15,81
+کیا اتوار یا پرسوں کو 11:30 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,9,57
+Kya kal 18:00 baje consultation mil sakta hai? Book karna hai. (185),book,consultation,roman_ur,18,68
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 70),cancel,consultation,ur,12,75
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 148),faq,cleaning,ur,17,82
+Can I book facial appointment Monday 16:30 baje?,book,facial,mixed_ur_en,9,48
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 103),price,cleaning,ur,16,76
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (33),faq,cleaning,mixed_ur_en,15,74
+Can I book haircut appointment Tuesday 10:00 baje?,book,haircut,mixed_ur_en,11,50
+براہ کرم حمزہ کے لیے پرسوں کو 18:00 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,13,64
+Sana ki haircut appointment Tuesday 10:00 wali cancel kar dein.,cancel,haircut,mixed_ur_en,19,63
+Hamza ki facial appointment ka time change karke Friday 15:00 kar dein. (114),reschedule,facial,mixed_ur_en,12,77
+معذرت، علی نہیں آ سکے گا، براہ کرم ہفتہ کی مشورہ بکنگ ختم کر دیں۔ (نمبر 190),cancel,consultation,ur,16,76
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 19:30 بجے کر دیں۔,reschedule,facial,ur,13,67
+dental checkup mein kitna time lagta hai aur kya parking available hai? (122),faq,dental_checkup,roman_ur,14,77
+Ayesha ki dental checkup appointment ka time change karke Friday 15:00 kar dein.,reschedule,dental_checkup,mixed_ur_en,14,80
+مجھے دانتوں کا چیک اپ کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 13:00 بجے کر دیں۔,reschedule,dental_checkup,ur,11,79
+Morning mein kitne baje open hotay hain for cleaning? (18),hours,cleaning,mixed_ur_en,18,58
+Kya kal 18:00 baje haircut mil sakta hai? Book karna hai.,book,haircut,roman_ur,19,57
+Kya kal 18:00 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,9,64
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 15:00 بجے کر دیں۔,reschedule,cleaning,ur,19,68
+Bata dein Tuesday ko haircut karwane ke kitne paise lagain ge?,price,haircut,roman_ur,18,62
+Can I book consultation appointment kal 18:00 baje?,book,consultation,mixed_ur_en,10,51
+consultation mein kitna time lagta hai aur kya parking available hai?,faq,consultation,roman_ur,19,69
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain?,faq,haircut,mixed_ur_en,12,68
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 136),faq,haircut,ur,16,87
+dental checkup mein kitna time lagta hai aur kya parking available hai? (182),faq,dental_checkup,roman_ur,10,77
+Omar ki haircut booking Friday 15:00 ko reschedule karni hai.,reschedule,haircut,roman_ur,12,61
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔,cancel,facial,ur,15,66
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 190),price,consultation,ur,18,76
+cleaning mein kitna time lagta hai aur kya parking available hai? (188),faq,cleaning,roman_ur,9,71
+Nadia ki cleaning booking parso 11:30 ko reschedule karni hai.,reschedule,cleaning,roman_ur,20,62
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں),faq,facial,ur,10,71
+Morning mein kitne baje open hotay hain for facial? (159),hours,facial,mixed_ur_en,20,57
+Nadia ki cleaning booking parso 11:30 ko reschedule karni hai. (113),reschedule,cleaning,roman_ur,19,68
+Kya facial ki fee mein consultation shamil hai ya alag charges hain? (69),price,facial,mixed_ur_en,13,73
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں),faq,cleaning,ur,13,72
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (108),faq,cleaning,mixed_ur_en,17,75
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain? (105),price,consultation,mixed_ur_en,20,80
+Kya aaj 13:00 baje dental checkup mil sakta hai? Book karna hai. (152),book,dental_checkup,roman_ur,15,70
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 124),cancel,facial,ur,13,76
+مجھے مشورہ کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 11:30 بجے کر دیں۔,reschedule,consultation,ur,13,67
+Kya cleaning ki fee mein consultation shamil hai ya alag charges hain? (153),price,cleaning,mixed_ur_en,10,76
+Kya Monday 16:30 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,12,65
+Saad ki cleaning appointment ka time change karke Tuesday 10:00 kar dein. (123),reschedule,cleaning,mixed_ur_en,15,79
+براہ کرم بتائیں دانتوں کا چیک اپ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (عثمان) (نمبر 142),price,dental_checkup,ur,11,89
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 15:00 بجے کر دیں۔,reschedule,haircut,ur,19,73
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 145),price,consultation,ur,20,76
+مجھے بال کٹوانے کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 16:30 بجے کر دیں۔,reschedule,haircut,ur,19,72
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم ہفتہ کی فیشل بکنگ ختم کر دیں۔ (نمبر 94),cancel,facial,ur,16,75
+Salon ki timings kya hain aur lunch break kab hota hai? (20),hours,consultation,roman_ur,10,60
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 18:00 بجے کر دیں۔,reschedule,facial,ur,15,66
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 184),faq,facial,ur,9,81
+Can I book dental checkup appointment parso 11:30 baje? (162),book,dental_checkup,mixed_ur_en,10,61
+Hamza ki facial appointment aaj 13:00 wali cancel kar dein. (159),cancel,facial,mixed_ur_en,15,65
+Mujhe apni Friday 15:00 wali facial booking khatam karwani hai. (149),cancel,facial,roman_ur,11,69
+معذرت، حمزہ نہیں آ سکے گا، براہ کرم پرسوں کی فیشل بکنگ ختم کر دیں۔ (نمبر 169),cancel,facial,ur,19,77
+Bata dein Friday ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,16,60
+کیا اتوار یا ہفتہ کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,14,56
+Omar ki haircut booking kal 18:00 ko reschedule karni hai.,reschedule,haircut,roman_ur,10,58
+Hamza ki facial appointment parso 11:30 wali cancel kar dein.,cancel,facial,mixed_ur_en,16,61
+Bata dein Monday ko cleaning karwane ke kitne paise lagain ge?,price,cleaning,roman_ur,12,62
+Kya aap ke clinic mein cleaning ke instruments sterilized hotay hain? (168),faq,cleaning,mixed_ur_en,14,75
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (135),faq,consultation,mixed_ur_en,15,79
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں),faq,haircut,ur,14,77
+براہ کرم علی کے لیے پرسوں کو 18:00 بجے مشورہ کا ٹائم فکس کر دیں۔,book,consultation,ur,18,64
+consultation mein kitna time lagta hai aur kya parking available hai? (65),faq,consultation,roman_ur,14,74
+Kya Tuesday 10:00 baje consultation mil sakta hai? Book karna hai.,book,consultation,roman_ur,20,66
+Can I book consultation appointment Tuesday 10:00 baje?,book,consultation,mixed_ur_en,17,55
+facial mein kitna time lagta hai aur kya parking available hai?,faq,facial,roman_ur,17,63
+Sana ki haircut appointment parso 11:30 wali cancel kar dein. (141),cancel,haircut,mixed_ur_en,20,67
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 109),price,facial,ur,10,76
+کیا اتوار یا پرسوں کو 15:00 بجے کلینک کھلا ہوتا ہے؟ (سعد),hours,cleaning,ur,19,57
+Mujhe apni Friday 15:00 wali dental checkup booking khatam karwani hai.,cancel,dental_checkup,roman_ur,12,71
+Bata dein aaj ko facial karwane ke kitne paise lagain ge?,price,facial,roman_ur,20,57
+Can I book haircut appointment Tuesday 10:00 baje? (186),book,haircut,mixed_ur_en,12,56
+Sana ki haircut appointment ka time change karke kal 18:00 kar dein.,reschedule,haircut,mixed_ur_en,17,68
+Hamza ki facial appointment ka time change karke Saturday 19:30 kar dein. (189),reschedule,facial,mixed_ur_en,18,79
+Sana ki haircut appointment ka time change karke Tuesday 10:00 kar dein.,reschedule,haircut,mixed_ur_en,17,72
+Can I book haircut appointment parso 11:30 baje? (141),book,haircut,mixed_ur_en,16,54
+Kya Tuesday 10:00 baje facial mil sakta hai? Book karna hai.,book,facial,roman_ur,12,60
+کیا اتوار یا پرسوں کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (حمزہ),hours,facial,ur,18,58
+Bata dein Tuesday ko consultation karwane ke kitne paise lagain ge? (200),price,consultation,roman_ur,10,73
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 49),faq,facial,ur,12,81
+facial mein kitna time lagta hai aur kya parking available hai? (179),faq,facial,roman_ur,14,69
+Morning mein kitne baje open hotay hain for cleaning? (93),hours,cleaning,mixed_ur_en,12,58
+کیا صفائی کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 73),faq,cleaning,ur,11,82
+Can I book consultation appointment Tuesday 10:00 baje? (165),book,consultation,mixed_ur_en,13,61
+Kya consultation ki fee mein consultation shamil hai ya alag charges hain?,price,consultation,mixed_ur_en,19,74
+کیا فیشل کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 94),faq,facial,ur,17,80
+Nadia ki cleaning booking kal 18:00 ko reschedule karni hai. (143),reschedule,cleaning,roman_ur,10,66
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (162),price,dental_checkup,mixed_ur_en,17,82
+براہ کرم حمزہ کے لیے ہفتہ کو 19:30 بجے فیشل کا ٹائم فکس کر دیں۔,book,facial,ur,18,63
+Ayesha ki dental checkup appointment aaj 13:00 wali cancel kar dein. (117),cancel,dental_checkup,mixed_ur_en,9,74
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 40),price,consultation,ur,19,75
+Sana ki haircut appointment aaj 13:00 wali cancel kar dein.,cancel,haircut,mixed_ur_en,15,59
+Kya Tuesday 10:00 baje dental checkup mil sakta hai? Book karna hai.,book,dental_checkup,roman_ur,12,68
+براہ کرم بتائیں بال کٹوانے کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (بلال) (نمبر 136),price,haircut,ur,12,82
+Morning mein kitne baje open hotay hain for cleaning? (78),hours,cleaning,mixed_ur_en,13,58
+Mujhe apni aaj 13:00 wali consultation booking khatam karwani hai.,cancel,consultation,roman_ur,10,66
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (102),price,dental_checkup,mixed_ur_en,20,82
+Sana ki haircut appointment Monday 16:30 wali cancel kar dein.,cancel,haircut,mixed_ur_en,20,62
+consultation mein kitna time lagta hai aur kya parking available hai? (80),faq,consultation,roman_ur,13,74
+Salon ki timings kya hain aur lunch break kab hota hai? (29),hours,facial,roman_ur,11,60
+Mujhe apni kal 18:00 wali facial booking khatam karwani hai.,cancel,facial,roman_ur,16,60
+براہ کرم بلال کے لیے ہفتہ کو 16:30 بجے بال کٹوانے کا ٹائم فکس کر دیں۔,book,haircut,ur,15,69
+Morning mein kitne baje open hotay hain for consultation?,hours,consultation,mixed_ur_en,18,57
+معذرت، عثمان نہیں آ سکے گا، براہ کرم ہفتہ کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 112),cancel,dental_checkup,ur,15,89
+haircut mein kitna time lagta hai aur kya parking available hai? (191),faq,haircut,roman_ur,12,70
+کیا بال کٹوانے کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 181),faq,haircut,ur,19,88
+براہ کرم بتائیں فیشل کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (حمزہ) (نمبر 169),price,facial,ur,20,76
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (ہفتہ) (نمبر 52),faq,dental_checkup,ur,17,92
+Can I book consultation appointment Monday 16:30 baje?,book,consultation,mixed_ur_en,10,54
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (42),price,dental_checkup,mixed_ur_en,9,81
+مجھے فیشل کا ٹائم تبدیل کروانا ہے، براہ کرم پرسوں 15:00 بجے کر دیں۔,reschedule,facial,ur,10,67
+consultation mein kitna time lagta hai aur kya parking available hai? (185),faq,consultation,roman_ur,9,75
+کیا اتوار یا ہفتہ کو 10:00 بجے کلینک کھلا ہوتا ہے؟ (عثمان),hours,dental_checkup,ur,15,58
+Iqra ki consultation appointment ka time change karke Monday 16:30 kar dein.,reschedule,consultation,mixed_ur_en,9,76
+معذرت، عثمان نہیں آ سکے گا، براہ کرم پرسوں کی دانتوں کا چیک اپ بکنگ ختم کر دیں۔ (نمبر 187),cancel,dental_checkup,ur,14,90
+Kya aap ke clinic mein consultation ke instruments sterilized hotay hain? (60),faq,consultation,mixed_ur_en,16,78
+براہ کرم بتائیں صفائی کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (سعد) (نمبر 133),price,cleaning,ur,12,76
+cleaning mein kitna time lagta hai aur kya parking available hai? (173),faq,cleaning,roman_ur,10,71
+Salon ki timings kya hain aur lunch break kab hota hai? (113),hours,cleaning,roman_ur,10,61
+Salon ki timings kya hain aur lunch break kab hota hai? (131),hours,haircut,roman_ur,16,61
+Kya aap ke clinic mein haircut ke instruments sterilized hotay hain? (81),faq,haircut,mixed_ur_en,17,73
+dental checkup mein kitna time lagta hai aur kya parking available hai? (107),faq,dental_checkup,roman_ur,14,77
+Kya dental checkup ki fee mein consultation shamil hai ya alag charges hain? (192),price,dental_checkup,mixed_ur_en,19,82
+Salon ki timings kya hain aur lunch break kab hota hai? (104),hours,facial,roman_ur,17,61
+براہ کرم بتائیں مشورہ کے چارجز کیا ہیں اور کوئی ڈسکاؤنٹ ہے؟ (علی) (نمبر 115),price,consultation,ur,13,76
+Iqra ki consultation appointment Saturday 19:30 wali cancel kar dein.,cancel,consultation,mixed_ur_en,9,69
+Morning mein kitne baje open hotay hain for cleaning?,hours,cleaning,mixed_ur_en,18,53
+Salon ki timings kya hain aur lunch break kab hota hai? (188),hours,cleaning,roman_ur,16,61
+Kya aap ke clinic mein dental checkup ke instruments sterilized hotay hain?,faq,dental_checkup,mixed_ur_en,10,75
+Iqra ki consultation appointment ka time change karke aaj 13:00 kar dein. (180),reschedule,consultation,mixed_ur_en,11,79
+Can I book haircut appointment Monday 16:30 baje?,book,haircut,mixed_ur_en,12,49
+مجھے صفائی کا ٹائم تبدیل کروانا ہے، براہ کرم ہفتہ 11:30 بجے کر دیں۔,reschedule,cleaning,ur,9,67
+کیا اتوار یا ہفتہ کو 13:00 بجے کلینک کھلا ہوتا ہے؟ (علی),hours,consultation,ur,9,56
+کیا دانتوں کا چیک اپ کے لیے پہلے سے بکنگ ضروری ہے یا واک ان بھی آ سکتے ہیں؟ (پرسوں) (نمبر 97),faq,dental_checkup,ur,11,93
+Bata dein parso ko consultation karwane ke kitne paise lagain ge?,price,consultation,roman_ur,20,65
